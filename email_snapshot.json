@@ -1,6 +1,6 @@
 [
   {
-    "id": "261d0c54-323c-4800-b0ca-bec51a5f59f6",
+    "id": "8c7fa6db-3ddb-4128-ac92-30fc01cf12d5",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Busted fluorescent light",
@@ -18,7 +18,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "c7d24113-e383-40ff-a771-1c13f4031dc1",
+    "id": "d72c3bbb-3243-4235-8680-e1f70c0ed95c",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Magnetic compass light busted",
@@ -36,7 +36,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "a6a046c0-5b16-4ea3-b43b-725e974dc814",
+    "id": "e36ec4f5-db3f-43f9-8f08-62e74da8cab5",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Not wearing complete PPE",
@@ -54,7 +54,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "ebe41e15-9b75-4bb9-84e3-55e64b634ecb",
+    "id": "410dd99b-7cb9-4119-a460-273c6a75a0dc",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Toilet Vacuum Valve",
@@ -72,7 +72,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "1fc0b43b-5c58-47b9-8e3f-9c01995e4ee3",
+    "id": "8e7a76b7-eaff-468b-8439-73c20cf5d39e",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Open side door",
@@ -90,7 +90,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "943633df-82b4-484b-9ae0-cfaf44f9cc02",
+    "id": "fb3e3dca-dfb7-442a-a90b-081461d68540",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Sealing of Bulkhead Frame #16 in engine room",
@@ -108,7 +108,7 @@
     "finalManagementComment": "Waiting further information from the captain."
   },
   {
-    "id": "a6e674a6-1402-473e-8531-17ebe7a0017c",
+    "id": "1ee6fc2f-fd8b-4467-a6f3-924750f17f37",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Tank top cover water leakage",
@@ -126,7 +126,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "d11da6a1-dabc-40b9-8a79-4ba9f9efbd2a",
+    "id": "b3fce89c-a32f-4ec2-aed2-9c2a61a35022",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "busted light",
@@ -144,7 +144,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "bf9aec3d-0bc8-434b-9cc9-94fa486cdaf2",
+    "id": "1023ab38-947a-4b00-9230-968c24d5455f",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Explosion proof Portable VHF Radio",
@@ -162,7 +162,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "0f267266-b1cf-44e7-b968-302472c4436e",
+    "id": "bee73304-41d1-41ba-98f4-0a083c366836",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Toilet in Passenger accommodation",
@@ -180,7 +180,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "d747258d-fd7f-4253-872d-c670634b4755",
+    "id": "89241182-f09a-40b0-a212-77694a213110",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Toilet vaccum system",
@@ -198,7 +198,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "4837616b-c567-44e3-9915-6c4e82392636",
+    "id": "93ed0f41-17bb-4da5-a9b6-6f493a75ba85",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "explosion proof portable radio",
@@ -216,7 +216,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "2718d98f-774a-4b99-ac47-9b18ae4483a3",
+    "id": "6623bf8b-c4ed-4efb-b0bf-a6c7948249d9",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "anti splash tape for auxilliary engine",
@@ -234,7 +234,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "51c3b788-c819-4136-be64-bcfb8c129301",
+    "id": "92f88754-c227-475a-ada5-13bd858eb542",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Busted lights in bridge stairway",
@@ -252,7 +252,7 @@
     "finalManagementComment": "NC closed and lightbulb is changed."
   },
   {
-    "id": "e4aa2b03-3f69-4ceb-ab8e-9e3ed95003ba",
+    "id": "a040f149-f04d-44ad-8a2b-a4b8d68db8da",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Cleaning snow on deck",
@@ -270,7 +270,7 @@
     "finalManagementComment": "Master to ensure that crew have and use the proper clothing."
   },
   {
-    "id": "ca57c02c-1169-4183-ae33-701b82c6b2c9",
+    "id": "b49b99ac-9100-4cf1-a7b6-a3ca6507524b",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Battery of Generator no.1",
@@ -288,7 +288,7 @@
     "finalManagementComment": "Corrective actions accepted. 2 new batteries received."
   },
   {
-    "id": "3817785e-10d2-4096-8cac-8f25a6f055f2",
+    "id": "7a6a999e-f7a1-48cd-83ca-99fdd1166aac",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Radio Batteries",
@@ -306,7 +306,7 @@
     "finalManagementComment": "Corrective actions accepted. 2 new batteries replaced."
   },
   {
-    "id": "d48e0ff2-eb6e-43b9-8076-d2ea4b644c34",
+    "id": "9a5e9b0d-39a7-48e7-91d9-3dc7f6e5ef06",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "expired equiptment onboard",
@@ -324,7 +324,7 @@
     "finalManagementComment": "Corrective actions accepted. Case will be closed once delivered. Replaced new Rockets, Hru, MOB smoke signal"
   },
   {
-    "id": "e222a118-1e48-46e6-bac1-7c5006296971",
+    "id": "48f4b128-2596-4ea0-b76e-4cd0c27f2b01",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Both fireman's outfits kept together in one place - not wide separated",
@@ -342,7 +342,7 @@
     "finalManagementComment": "Corrective actions accepted. Built new fireman's outfit locker located on 2nd deck accomodation"
   },
   {
-    "id": "d38b8982-003b-4f6c-a9d3-cd9eb0220dd1",
+    "id": "3f4fa3f6-4b1e-45ca-a130-142909b0df1c",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Draught stop missing in over a ceiling panels om maindeck to be provided, space lenght 14 meters",
@@ -360,7 +360,7 @@
     "finalManagementComment": "Corrective actions accepted. Installed in pax accomodtion as per Rina instruction"
   },
   {
-    "id": "9b4aaa25-5f9d-4cae-89e3-ad24603aa763",
+    "id": "026fc59c-053c-497c-900a-635626e208cb",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Emergency lightning at stowage position of liferafts and rescue boat to be provided",
@@ -378,7 +378,7 @@
     "finalManagementComment": "Corrective actions accepted. Case closed once installed."
   },
   {
-    "id": "c3efa13e-f48f-40fc-8f0c-ebea31266f2e",
+    "id": "364652db-3efb-4bbb-8f4a-5da76cd3f57f",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Poster with operating instruction for liferafts in theier vicinity",
@@ -396,7 +396,7 @@
     "finalManagementComment": "Corrective actions accepted."
   },
   {
-    "id": "6bb70d5b-c38b-4304-977a-cb7353193b27",
+    "id": "3ef49c0b-7f35-4a59-b6a7-80f81ede3599",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Overdue internal audit",
@@ -414,7 +414,7 @@
     "finalManagementComment": "Audit completed. Report attached to the system."
   },
   {
-    "id": "c3b18284-2553-45f3-ae58-ac01d3110211",
+    "id": "ae14d80c-b216-4ea1-aba7-ee0859c8e073",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "clogging of bridge window sprinkler",
@@ -432,7 +432,7 @@
     "finalManagementComment": "New pipe was installed. NC closed."
   },
   {
-    "id": "6367e136-8c7f-4330-9908-b0d45c95a587",
+    "id": "159660c0-a41e-4e0a-a1a9-a84c72e51617",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "sprinkler onboard",
@@ -450,7 +450,7 @@
     "finalManagementComment": "PAX number reduced to 36. No need sprinkler system."
   },
   {
-    "id": "f045d534-05f1-48af-8b7c-7276d1fa309a",
+    "id": "a96ab478-e38b-4128-a772-e2e5bd66068f",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Co2 Room Not Gas tight door",
@@ -468,7 +468,7 @@
     "finalManagementComment": "Case closed. New fire plan issued."
   },
   {
-    "id": "254de25e-8287-47ea-a36a-f2f41d3135a5",
+    "id": "c06c7ae8-75ce-4cec-a683-81ea15204b01",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "MOB crane motor defective",
@@ -486,7 +486,7 @@
     "finalManagementComment": "Corrective actions accepted."
   },
   {
-    "id": "113082dc-c062-4928-b974-3b86ddcca36b",
+    "id": "7622c2b2-c1de-4432-9ef1-3b49be451a70",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "working in enclosed space",
@@ -504,7 +504,7 @@
     "finalManagementComment": "Procedure for working inside enclosed spaces to be followed."
   },
   {
-    "id": "eedea356-141b-4e2f-b08d-f6819823418f",
+    "id": "4e3284c1-f694-46ba-a06e-002bc4329d63",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "search light starboard",
@@ -522,7 +522,7 @@
     "finalManagementComment": "Corrective actions accepted."
   },
   {
-    "id": "ea6939f1-f835-401c-8abd-2631ac8342c8",
+    "id": "afa4b6bd-fe98-4911-b1a6-de2d290a0d90",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "crane hydraulic pipe leakage",
@@ -540,7 +540,7 @@
     "finalManagementComment": "Corrective actions accepted."
   },
   {
-    "id": "5903ff34-285f-40aa-8050-124503b6fd74",
+    "id": "f6ea3bcd-7a28-4a55-9fa6-040ec9fbfdb8",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "busted light in stairs going up to Bridge",
@@ -558,7 +558,7 @@
     "finalManagementComment": "Light was fixed by the engineer."
   },
   {
-    "id": "65c2c2d3-c1ba-4541-820c-3db40fd2ab1e",
+    "id": "a28720f0-66b2-4205-93ef-7c3917a57199",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Passenger stumbled on deck",
@@ -576,7 +576,7 @@
     "finalManagementComment": "We suggest to put no go areas signs, ropes when vessel is sailing in rough waters."
   },
   {
-    "id": "a2179d46-42fc-44c6-9ac5-59a29dded347",
+    "id": "7bf89a89-c2da-40a3-af36-acfdb5269cf9",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Steering indicator not working well",
@@ -594,7 +594,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "1237fb42-2f9b-490a-b8e1-9bbd41d64e39",
+    "id": "54ac8890-ab9a-4297-91cb-32f54d8acad4",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Ships pontoon dent",
@@ -612,7 +612,7 @@
     "finalManagementComment": "The dent will be fixed in the drydock."
   },
   {
-    "id": "3a9945f2-f8a4-4168-b6f6-54184468dac0",
+    "id": "0c04cc01-6322-4713-b12d-9a7e397521ce",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "toilet vaccum",
@@ -630,7 +630,7 @@
     "finalManagementComment": "Cloesed."
   },
   {
-    "id": "d68e0c96-f968-48df-a7f0-2070ae2812e5",
+    "id": "fe92e398-276a-4e50-a92b-8707572530c0",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Generator no. 1 unusual sound/noise during running",
@@ -648,7 +648,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "36146915-7a0b-4006-9023-a9926a958cfe",
+    "id": "e34da864-0f9b-4549-832d-4f90090f7f8c",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Main engine lubeoil temperature",
@@ -666,7 +666,7 @@
     "finalManagementComment": "Closed"
   },
   {
-    "id": "70c1fa59-9c25-4785-935a-638af3db490f",
+    "id": "90c32a4d-4f17-4e04-abd0-f20f6226062f",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Navigational lights busted",
@@ -684,7 +684,7 @@
     "finalManagementComment": "Closed"
   },
   {
-    "id": "638eba14-2033-4114-a5d7-68c39d9114ff",
+    "id": "49dfa276-ce6b-4505-a587-83056d019385",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "hydraulic hose",
@@ -702,7 +702,7 @@
     "finalManagementComment": "CLosed"
   },
   {
-    "id": "9ef99898-69d4-4c6b-a762-dea87c7177f9",
+    "id": "01591e1e-8be7-48d8-904e-3798ad8ed72b",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Galley refrigerator",
@@ -720,7 +720,7 @@
     "finalManagementComment": "Closed."
   },
   {
-    "id": "e87e5e10-77e7-44d0-afe8-f3584665a9f8",
+    "id": "b257fa92-98b8-482f-be94-374ba62a1f66",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Storage capacity for waste on board",
@@ -738,7 +738,7 @@
     "finalManagementComment": "CLosed"
   },
   {
-    "id": "5463e8fc-ba16-4545-ac8e-236fd901fb31",
+    "id": "ca852034-30db-4999-9381-4c6e994f8ea2",
     "vessel": "Billefjord",
     "type": "OBS",
     "title": "Pre- arrival notification to current port",
@@ -756,7 +756,7 @@
     "finalManagementComment": "Re-arrival waste declared in SafeSeaNet - will be done each year when leaving Tromsø."
   },
   {
-    "id": "27f73a2c-22fa-4260-b78a-f773bdcc0734",
+    "id": "6179ef48-dfbd-4777-8d7e-80a03752add2",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Garbage Record books WR",
@@ -774,7 +774,7 @@
     "finalManagementComment": "NC closed."
   },
   {
-    "id": "e515ff77-a5ee-4426-bb2e-4ae54cb13ccb",
+    "id": "1bf5eafa-8dc3-4e7d-b79c-75e1f639eff8",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "L.O. alarm in Engine room",
@@ -792,7 +792,7 @@
     "finalManagementComment": "Well done - no further comments."
   },
   {
-    "id": "da7a5f4a-149b-453e-bb2e-d2ab380065b1",
+    "id": "746ff5ea-4541-4060-9548-eb3eb1c8af7f",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Broken hydraulic hose of cargo crane",
@@ -810,7 +810,7 @@
     "finalManagementComment": "Please inspect all hoses o the cargo crane to learn whether other hoses need replacing."
   },
   {
-    "id": "8b764f64-cc89-4a85-9030-d152fdf6c929",
+    "id": "709139ba-e15a-4018-a16b-c1a2fdcc4be4",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Life bouy in Main deck - PSC Deficiency #2",
@@ -828,7 +828,7 @@
     "finalManagementComment": "Closed out."
   },
   {
-    "id": "959fe8fa-9e4e-4c50-92be-c4695edc22f7",
+    "id": "158fccb9-8b3c-461c-b485-51eff21da2d5",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Fjordcruise passage plan - PSC deficiency #1",
@@ -846,7 +846,7 @@
     "finalManagementComment": "Closed out - will be followed up at internal audit."
   },
   {
-    "id": "1bb20369-8b9d-456e-9484-1c41dfd30ab4",
+    "id": "62639011-df61-4f47-81f8-832644097098",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Busted masthead light",
@@ -864,7 +864,7 @@
     "finalManagementComment": "Closed out."
   },
   {
-    "id": "978e4415-2215-4d36-aa7e-68bbdbbd77cd",
+    "id": "5502c294-4baa-4c1b-b8bc-cb7b6b42fa32",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Busted Navigational lights starboard",
@@ -882,7 +882,7 @@
     "finalManagementComment": "Closed out."
   },
   {
-    "id": "877ff267-d1a3-43fb-b5e3-dca1186c1d19",
+    "id": "ed88b849-0d0f-436f-b2a0-75bfda0f1ea0",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "generator break down",
@@ -900,7 +900,7 @@
     "finalManagementComment": "Closed out."
   },
   {
-    "id": "f0c19a92-4e41-4d7b-aab5-702a01d44529",
+    "id": "8165c2c8-d657-4d65-935b-0e801c7e5bc3",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Battery and alternator of Generator no. 1",
@@ -918,7 +918,7 @@
     "finalManagementComment": "Closed out."
   },
   {
-    "id": "9b828582-b8cc-48b2-94af-0b4bb0f5c37f",
+    "id": "b9dfa1de-7ce8-49cd-bc55-6062b738f1c1",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Slippery Deck",
@@ -936,7 +936,7 @@
     "finalManagementComment": "Closed out."
   },
   {
-    "id": "f3e26918-3233-46bc-9e85-0caf7736fb88",
+    "id": "e5654f08-701b-4e97-81b4-263ce08be0fe",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "not wearing hardhat during heaving  up anchor chain in drydock",
@@ -954,7 +954,7 @@
     "finalManagementComment": "Closed out."
   },
   {
-    "id": "0801ef77-7f85-424c-aee9-c8193fd7da99",
+    "id": "001ee0c8-1d01-4422-92be-bb5a946235ab",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "self closing valve on sounding pipes in engine room",
@@ -972,7 +972,7 @@
     "finalManagementComment": "Closed out."
   },
   {
-    "id": "ab6c8f4b-5f62-4e5b-a367-9d0a7697640a",
+    "id": "d02771cd-cb96-4f4e-a5f3-e634aab33359",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Froozen roller fairlead in forcastle deck",
@@ -990,7 +990,7 @@
     "finalManagementComment": "NC closed out"
   },
   {
-    "id": "41b1533f-5a62-44c0-84fe-9c36c5364a2b",
+    "id": "11287891-61a5-441b-8ca1-5e25f2dfcde0",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "External ISM Audit - NC 2 - Risk Assessments",
@@ -1008,7 +1008,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "ae9567f1-ad13-4038-81f2-d6df1277b13a",
+    "id": "8777040f-f1d4-4e13-902f-afbf6e4d60ca",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "External ISM Audit - NC 1 - Ineffective maintenace",
@@ -1026,7 +1026,7 @@
     "finalManagementComment": "Items rectified - closed out"
   },
   {
-    "id": "07b3634b-1d7f-4587-a4fe-cd45db3ab5f5",
+    "id": "ed523797-8344-4bca-be5c-ad7c6ca1b136",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "starboard side search light Busted",
@@ -1044,7 +1044,7 @@
     "finalManagementComment": "NC closed."
   },
   {
-    "id": "e30f8f3b-7acc-495e-bdff-7b962b6b6a3c",
+    "id": "cecaeb9f-8ac9-4e11-b357-1eca11a67634",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Leaking in AUX engine and minor leaking from quick closing valve",
@@ -1062,7 +1062,7 @@
     "finalManagementComment": "Overhauled i drydock, NC closed"
   },
   {
-    "id": "30ec1f83-324d-4126-afd4-895af4409dd9",
+    "id": "57635192-9ed1-48fe-9c0f-534664ce67a9",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "All outdoors light on boat deck missing its weather integrity due to missing lids or damaged lamps cover",
@@ -1080,7 +1080,7 @@
     "finalManagementComment": "Lights replaced - NC closed."
   },
   {
-    "id": "6459c749-c98b-42b6-a461-03bb3b782f0d",
+    "id": "dc1692ae-e1df-4651-b444-e4ee465ab06d",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Missing text in life bouy port of registry",
@@ -1098,7 +1098,7 @@
     "finalManagementComment": "Noted - and closed."
   },
   {
-    "id": "fee4addd-3586-4baf-b5af-d8a40a321d64",
+    "id": "8e75dea4-ae9d-4e8d-a4dc-d0f500f8e604",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Deteriorated hydraulic hoses on mc gregor system.",
@@ -1116,7 +1116,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "979ab007-9f7c-40bc-9d08-17f97f1f923b",
+    "id": "f3051f32-fdc5-4afb-be7d-69c88b427a1f",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "A passenger stumbled on forcastle deck.",
@@ -1134,7 +1134,7 @@
     "finalManagementComment": "Noted - closed."
   },
   {
-    "id": "c8f4fd2d-acec-4716-9f06-aed47b795413",
+    "id": "70cda6d8-98b7-4bd9-a8ba-a4275f1da188",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Main engine No. 4 injector low exhaust pressure",
@@ -1152,7 +1152,7 @@
     "finalManagementComment": "Closed."
   },
   {
-    "id": "68bfd9c5-444d-41c1-9694-6868bcbb563a",
+    "id": "a3f32f6e-a856-48f9-8ade-a4afb5fa752d",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "lLubricating oil pump is leaking.",
@@ -1170,7 +1170,7 @@
     "finalManagementComment": "Noted - and closed."
   },
   {
-    "id": "1a4123f2-aaf6-43b2-acd5-9c651e9847f0",
+    "id": "9f923114-404a-4dbf-a7b0-6ab7a3c346e3",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Ships whistle not working",
@@ -1188,7 +1188,7 @@
     "finalManagementComment": "Noted - closed."
   },
   {
-    "id": "5b625bf3-e00a-4bdf-8870-1f0fa1aaabb0",
+    "id": "9676c653-bdc7-449c-9bd4-ae861e0317eb",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Galley sink was clogged",
@@ -1206,7 +1206,7 @@
     "finalManagementComment": "Noted - and closed."
   },
   {
-    "id": "7c3768e4-5df6-4800-92e9-5d53fb4afebe",
+    "id": "d7ea6486-f6d4-492d-aa9d-0b2d6735f939",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "General alarm sound error",
@@ -1224,7 +1224,7 @@
     "finalManagementComment": "CLosed."
   },
   {
-    "id": "e8d1d333-648d-44ff-8f12-96878d74c63a",
+    "id": "90da81b2-271d-4861-82ae-2b637c55b5c5",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Obstruction in cargo hold stairs",
@@ -1242,7 +1242,7 @@
     "finalManagementComment": "Noted - closed."
   },
   {
-    "id": "c64be890-22cc-4beb-9fd4-6538480e2fa7",
+    "id": "f8b5b971-d191-49ad-a3ae-02cbf7c249fb",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Passenger sitting in ships bulwark",
@@ -1260,7 +1260,7 @@
     "finalManagementComment": "Noted - and closed."
   },
   {
-    "id": "fcad5fc4-0654-4dba-a442-82507ad9a186",
+    "id": "e4c636d0-cb3c-4ddc-abf7-091df1ded008",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Earth fault in fire alarm system",
@@ -1278,7 +1278,7 @@
     "finalManagementComment": "Closed."
   },
   {
-    "id": "01632617-c9a2-4575-acf2-25709cd54979",
+    "id": "e52ad6c6-dfd1-421f-9951-f684c09c428b",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "icy fore deck",
@@ -1296,7 +1296,7 @@
     "finalManagementComment": "Noted - closed."
   },
   {
-    "id": "17582bf9-46e5-4037-8650-3b415d0bb444",
+    "id": "28dc22ce-ac48-4e5f-ae5c-b9a0bd38b442",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Lashing of chairs in sundeck during helicopter training exercise",
@@ -1314,7 +1314,7 @@
     "finalManagementComment": "Noted - and closed."
   },
   {
-    "id": "01d54732-783e-4ef3-867b-c13644c23103",
+    "id": "5efe2aaa-0cc5-4915-b0e2-ba8e3ada1763",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "The gangway safety net was damaged",
@@ -1332,7 +1332,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "5e3758b3-00dc-479d-84ac-4895f096f542",
+    "id": "1ab16cd3-0b21-45b9-9004-5c94f67c3fb0",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "MOB engine hard to start",
@@ -1350,7 +1350,7 @@
     "finalManagementComment": "Closed."
   },
   {
-    "id": "2ac592f5-4417-4201-becc-df462e2609fa",
+    "id": "58fd57ba-fd6f-4b19-8138-711131e7646e",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Air compressor - oil level level.",
@@ -1368,7 +1368,7 @@
     "finalManagementComment": "Rectified - and closed. Engineer to monitor the oil level at appropriate intervals."
   },
   {
-    "id": "3d242b31-9cb5-43d5-85ee-30983d6e8474",
+    "id": "a139014e-8d2a-4ba9-9c7a-fc2f9741f5f0",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Passenger fell down on the floor",
@@ -1386,7 +1386,7 @@
     "finalManagementComment": "Noted - and closed."
   },
   {
-    "id": "4c19daa6-aa87-46f3-b557-cb65ecc9dbe3",
+    "id": "25f595e5-78bc-4b95-845f-969880bf4e85",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Crane wire damaged",
@@ -1404,7 +1404,7 @@
     "finalManagementComment": "Wire repaired - closed."
   },
   {
-    "id": "d81654ab-3c4b-4496-b753-4d87ca38e40a",
+    "id": "ea5db357-019a-4818-bc83-3fd5eafa09f9",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "rudder indicator",
@@ -1422,7 +1422,7 @@
     "finalManagementComment": "Rectified - and closed"
   },
   {
-    "id": "d0b51b5f-2cd7-41bb-8c31-d69783551a4f",
+    "id": "3eba0aec-c165-45c7-820a-d1e253455900",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Forward floodlight portside not working",
@@ -1440,7 +1440,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "3bcc8ee9-e54b-4fb6-9298-25cadda2837f",
+    "id": "e89b1789-28ee-4df7-bdec-c2eaf166c4c1",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Gangway rope line twisted",
@@ -1458,7 +1458,7 @@
     "finalManagementComment": "Corrective actions accepted. Well done."
   },
   {
-    "id": "fc74a47e-3d75-4e96-afcd-12432d7e0e76",
+    "id": "3974804e-a17d-4c7d-8de2-08f59ee64c7c",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "leakage in fire hose nozzle",
@@ -1476,7 +1476,7 @@
     "finalManagementComment": "Corrective actions accepted. Well done."
   },
   {
-    "id": "d14b2ee2-4b4b-4f0d-9952-4c254e910b7d",
+    "id": "72ea6405-d2ab-4f90-9584-6eced5271d52",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "MOB boat hard to start",
@@ -1494,7 +1494,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "edd16fa7-fd6b-420e-8608-9d90d42996bd",
+    "id": "b3b50eba-86f7-4b29-83cc-449aed3f6478",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Main engine Push rod oil  leakage",
@@ -1512,7 +1512,7 @@
     "finalManagementComment": "Case closed. Rectified 09.01"
   },
   {
-    "id": "eb8258ba-2126-4f00-afa0-cae4e4136a22",
+    "id": "52c75d65-2b1d-49c0-a399-4def927164ca",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Main engine clutch alarm",
@@ -1530,7 +1530,7 @@
     "finalManagementComment": "Well done, case closed."
   },
   {
-    "id": "7c26a4b0-5f8a-41f8-af4c-05ca01e86f7e",
+    "id": "ae30539c-d5f2-4978-b416-5eccb289797f",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Restricted area signage in bridge deck",
@@ -1548,7 +1548,7 @@
     "finalManagementComment": "Well done, please inspect all areas with all signs and replace if necessary. Case closed."
   },
   {
-    "id": "9a490436-60d3-431d-885d-fa51af71c980",
+    "id": "518fb043-0588-49a7-8261-9d9b59b7b396",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "navigational lights busted",
@@ -1566,7 +1566,7 @@
     "finalManagementComment": "Corrective actions accepted. Well done"
   },
   {
-    "id": "cbd335cf-25f1-44fd-85f9-0d30fdc18197",
+    "id": "9fe85751-da8f-4e80-913c-21f5de6bda0f",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Hand sanitizer again after sight seeing tour in Russian settlement, barentsburg/Pyramiden",
@@ -1584,7 +1584,7 @@
     "finalManagementComment": "Corrective actions accepted."
   },
   {
-    "id": "c601d43c-983b-4390-9ae3-8a5c8e8814d3",
+    "id": "673cdbce-ce55-455e-b2ae-e15e3451b39e",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "children climbing in anchor windlass",
@@ -1602,7 +1602,7 @@
     "finalManagementComment": "Corrective actions accepted. Restricted area posters should be in place."
   },
   {
-    "id": "c46d81fc-f2f5-424d-9255-b3b508f300cf",
+    "id": "72dcf0d6-6423-473e-b375-eeb12d0fb1c1",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Toilet vacuum motor not working",
@@ -1620,7 +1620,7 @@
     "finalManagementComment": "Case closed as Captain informed that the case is fixed."
   },
   {
-    "id": "91f170c7-0969-44e9-a40a-12197c15e397",
+    "id": "7e6453f0-8f5c-4c7a-ae80-ea03c75dffdb",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "bilge sensor alarm in steering room",
@@ -1638,7 +1638,7 @@
     "finalManagementComment": "Corrective actions accepted. Good job. Case closed 20.06.2020"
   },
   {
-    "id": "de854629-d89d-4178-8071-d0602483dddb",
+    "id": "879c338e-5551-40ca-aab1-0a2d0a6c87aa",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "water tight door plate deteriorated",
@@ -1656,7 +1656,7 @@
     "finalManagementComment": "Corrective action accepted. Well done. Case closed.20.06.2020"
   },
   {
-    "id": "59ec6053-421e-4d08-b8e8-c7a7265b14b4",
+    "id": "eb0e296e-5d93-4bb0-9706-1c73bff035da",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "wet deck in sundeck and maindeck",
@@ -1674,7 +1674,7 @@
     "finalManagementComment": "Corrective actions accepted. Well observed."
   },
   {
-    "id": "60b2e9b2-b4a1-49ca-8ee9-3e0e2822f0ee",
+    "id": "bac33d98-e5a4-44dc-8939-4943c1e862e1",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "social distancing in the Bar",
@@ -1692,7 +1692,7 @@
     "finalManagementComment": "Corrective actions accepted. Well done."
   },
   {
-    "id": "36daac3c-8fb8-4c88-8ec9-566979abd782",
+    "id": "224ef5d5-6062-4959-aa11-35fd83f85618",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Clogged toilet pipe",
@@ -1710,7 +1710,7 @@
     "finalManagementComment": "Corrective actions accepted. Well done."
   },
   {
-    "id": "3f47513c-98b2-440f-a401-e9f49c219998",
+    "id": "73c3d8a7-f9d2-4343-9ffe-45bd210c79c0",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Hull dented port and starboard Pontoon",
@@ -1728,7 +1728,7 @@
     "finalManagementComment": "Case closed after video call with NMA May 17."
   },
   {
-    "id": "1b63340d-7ad4-447f-b0ae-7792afb894de",
+    "id": "1fe6f5ba-d7eb-4f8f-9ad3-f7bf4bde4d9d",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "ships whistle not working",
@@ -1746,7 +1746,7 @@
     "finalManagementComment": "Issue solved - case closed."
   },
   {
-    "id": "abfd4ed7-e45e-4fa0-8166-43be69136088",
+    "id": "1905575e-5b0e-41aa-9499-7d54b1007c38",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "cooler strainer full of ice",
@@ -1764,7 +1764,7 @@
     "finalManagementComment": "Corrective actions accepted. Well done."
   },
   {
-    "id": "497ba683-74d0-4031-9ea6-b25a07c89faa",
+    "id": "669a5267-59f2-4003-80fb-fd5489b65281",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "additional mooring rope during bad weather",
@@ -1782,7 +1782,7 @@
     "finalManagementComment": "Corrective actions accepted."
   },
   {
-    "id": "f0d062cb-76cd-45be-94da-62625401f186",
+    "id": "fd4e557a-31c4-4c93-9fef-a2847f28e352",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "radar scanner rotating/open",
@@ -1800,7 +1800,7 @@
     "finalManagementComment": "Corrective action accepted. You could print and put on the windows poster that before going up to the bridge deck, please inform the bridge."
   },
   {
-    "id": "56e3d97f-ae24-45d1-9fdc-f26916885b04",
+    "id": "7a6eeb1d-98a6-411d-aa08-b41fb83c2cd7",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Bridge door signage/restricted",
@@ -1818,7 +1818,7 @@
     "finalManagementComment": "Well done. Rules should be strict now and no any passengers allowed to pass restricted areas."
   },
   {
-    "id": "2812bb6c-26e6-4f47-9964-d8cf73fe44da",
+    "id": "a8a958cc-f7bb-427b-b4b8-0f6e65a74c7c",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Clean and disinfect the Passenger accommodation",
@@ -1836,7 +1836,7 @@
     "finalManagementComment": "Well done. This is serious nowadays so we all need to be careful."
   },
   {
-    "id": "bda96f7b-c349-4aad-b9e7-67692cd6b81a",
+    "id": "872dd51b-06eb-471e-b346-b52220df4a2a",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Main engine high Pressure pipe leakage",
@@ -1854,7 +1854,7 @@
     "finalManagementComment": "Corrective actions accepted. Well done. Case closed. 15.03.2020"
   },
   {
-    "id": "83e02a3d-93d9-4d2a-a542-3bd45885e52a",
+    "id": "d1a2c589-3c11-4f08-a156-d3cc7dca50ae",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "toilet vacuum pump sensor not working properly",
@@ -1872,7 +1872,7 @@
     "finalManagementComment": "Corrective actions accepted. Case closed. 15.03.2020"
   },
   {
-    "id": "e6d900ab-5a92-4b45-b81a-796a1b8b6d12",
+    "id": "d216bdbc-8461-4396-96aa-4a7854ac4657",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Slippery deck",
@@ -1890,7 +1890,7 @@
     "finalManagementComment": "Corrective actions accepted. Good job."
   },
   {
-    "id": "a8e9af8f-c2ed-4af8-b4b5-265da2014bea",
+    "id": "30038be3-2fc2-4848-9476-3f2b049cc95a",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "anchor windlass no cover while sailing and exposed to cold weather",
@@ -1908,7 +1908,7 @@
     "finalManagementComment": "Corrective actions accepted. Good job."
   },
   {
-    "id": "8fe65b16-a09a-4ab4-ab39-4aebf05245a3",
+    "id": "b468fa07-8792-46e9-b0bd-1c31f13af998",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "water tight door lever not properly lock while sailing from tromso to longyearbyen",
@@ -1926,7 +1926,7 @@
     "finalManagementComment": "Corrective actions accepted. This should be checked before departure.."
   },
   {
-    "id": "312333ac-7c37-4dde-a08e-b2df92dac2af",
+    "id": "cda19849-acb6-4347-b7e6-f371dee67886",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Chart not updated, Port state required Norwegian chart on board",
@@ -1944,7 +1944,7 @@
     "finalManagementComment": "Case closed. Evaluated before the voyage to Svalbard. Date: 19.02.2020."
   },
   {
-    "id": "7ee6a341-3da8-4c3c-a47d-b645e18eb95f",
+    "id": "1cef1c0b-4d49-4e95-836f-ee23a9b707e3",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "passage plan not signed by officer",
@@ -1962,7 +1962,7 @@
     "finalManagementComment": "Corrective actions accepted. All officers shall sign the passage plan before the voyage."
   },
   {
-    "id": "adc72a37-68e3-442c-85cc-35b9974b4548",
+    "id": "ac49fb8c-fb05-4f9d-b3ee-b5d4c24744b4",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "loose searchlight handle",
@@ -1980,7 +1980,7 @@
     "finalManagementComment": "Closed 18.10.2019"
   },
   {
-    "id": "b83ac227-dd97-4a98-8eda-f35b16236eec",
+    "id": "3ef415db-bf8d-4c81-bc2f-9666870ae8d3",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Painting in chain locker",
@@ -1998,7 +1998,7 @@
     "finalManagementComment": "Corrective actions accepted."
   },
   {
-    "id": "0b704247-e469-4227-88ee-16f4fa04b837",
+    "id": "d8f16dd0-6962-44d5-8fb0-4209e6e8bf7b",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Broken socket of Masthead light",
@@ -2016,7 +2016,7 @@
     "finalManagementComment": "NC closed 02.10.2019"
   },
   {
-    "id": "e1407165-0b05-4827-b801-ea0444e1dcdb",
+    "id": "0a89d0e5-ba37-4458-abb8-6b80f8b375d2",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Aft 2nd deck flourescent light",
@@ -2034,7 +2034,7 @@
     "finalManagementComment": "NC closed 02.10.2019"
   },
   {
-    "id": "f2d66cda-eba4-4572-aeba-f53fcd4d927f",
+    "id": "fd6d611a-ec7a-4eed-8648-7b0304da0868",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Passenger standing in a bow during rough sea",
@@ -2052,7 +2052,7 @@
     "finalManagementComment": "NM closed 02.10.2019"
   },
   {
-    "id": "9e13fe8c-b6bb-4b20-a180-7c35bd88e408",
+    "id": "a9a2d5d3-a848-482a-a24d-e34b2a98347b",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Guideline for throwing rope",
@@ -2070,7 +2070,7 @@
     "finalManagementComment": "See remarks, NM closed 02.10.2019"
   },
   {
-    "id": "55ded826-7e48-416d-9f07-516036a70034",
+    "id": "66b04cc5-c981-46e1-973e-71864016094c",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Passenger standing closed to bitts while docking manuever",
@@ -2088,7 +2088,7 @@
     "finalManagementComment": "NM closed 02.10.2019"
   },
   {
-    "id": "6ac23b25-dc95-4264-b52b-000f0b59d892",
+    "id": "0cf0cbef-fc7b-42c1-b02e-32f770ae72ec",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "wet floor of passenger acommodation",
@@ -2106,7 +2106,7 @@
     "finalManagementComment": "NM closed 02.10.2019"
   },
   {
-    "id": "053b143f-5868-4a9a-a062-5f954e44bd0d",
+    "id": "925a889b-09ca-4d8e-8989-13d1d7c4c89a",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Entering cargo hold directly after opening the hatch",
@@ -2124,7 +2124,7 @@
     "finalManagementComment": "Corrective actions accepted."
   },
   {
-    "id": "3a3e672b-a32e-4bbc-9f74-ea1d3752155d",
+    "id": "076b738f-f2e9-4fa3-b14a-8b1dde62299d",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Not wearing Hard hat during crane operation",
@@ -2142,7 +2142,7 @@
     "finalManagementComment": "Corrective actions accepted. Captain should hold a safety meeting as this is not first case regarding PPE using."
   },
   {
-    "id": "1b0acbe0-8c94-4aff-9e73-918aa45cac5d",
+    "id": "bbbc2ca7-f1be-4ff8-a54d-df904354c59b",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Working in side of the boat while picking up  ice for the guest without life vest",
@@ -2160,7 +2160,7 @@
     "finalManagementComment": "Corrective actions accepted. The crew must be instructed accordingly"
   },
   {
-    "id": "785efae2-2f32-4794-9fb4-4664a960a036",
+    "id": "9dd55a8a-cc28-43ce-9d5a-e4fb49679095",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "Applying Rust remover with out safety goggles",
@@ -2178,7 +2178,7 @@
     "finalManagementComment": "The crew should be instructed about wearing PPE while working with hazardous chemicals. Corrective actions accepted. Captain to instruct crew members, that this is not acceptible from crew members, to work without PPE when required."
   },
   {
-    "id": "b0dcfcba-e414-4d0a-8594-e0e16b7867a0",
+    "id": "6b9f7e5a-0f7e-4041-9dbb-90e15b69904e",
     "vessel": "Billefjord",
     "type": "NM",
     "title": "obstruction at engine room stairs",
@@ -2196,7 +2196,7 @@
     "finalManagementComment": "Corrective actions accepted. All emergency exit routes should be without any obstruction in the way."
   },
   {
-    "id": "7a32c7d5-0185-4bf7-a292-e23d0a27b540",
+    "id": "a3c99a47-3242-4cde-9e21-7d2c2d43dfeb",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Toilet Vacuum Pump",
@@ -2214,7 +2214,7 @@
     "finalManagementComment": "Closed"
   },
   {
-    "id": "b9783155-dae9-4c59-9031-ec8d2308f759",
+    "id": "8157a4b1-60b4-48e2-930d-09deabe52d37",
     "vessel": "Billefjord",
     "type": "NC",
     "title": "Small Leakage of Generator #1, Sea Water Pump",
@@ -2232,7 +2232,7 @@
     "finalManagementComment": "Closed by Master"
   },
   {
-    "id": "f04dae03-5705-44c3-b7d9-33ee340a147d",
+    "id": "2bf4c7e5-ee75-41de-abd7-2c582411bac4",
     "vessel": "Samson",
     "type": "NM",
     "title": "Blackout",
@@ -2250,7 +2250,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "44382cff-38d7-4dbc-882f-f4e52ed66b85",
+    "id": "d7a81a83-af7e-4bf9-a0fa-ee38ad3733e4",
     "vessel": "Samson",
     "type": "OBS",
     "title": "ISM Audit REC #1 - Training Manuals",
@@ -2268,7 +2268,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "89e6e66a-11d1-4949-a0d1-07cb210d5075",
+    "id": "043ec47d-e7a3-4e4e-896c-71a9ce178104",
     "vessel": "Samson",
     "type": "NC",
     "title": "ISM Audit NC #5 - Deck crane not inspedted",
@@ -2286,7 +2286,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "988c4596-6829-4a9e-b299-2a4944e8c1fe",
+    "id": "84060051-bc2a-4298-bc58-c8257043a317",
     "vessel": "Samson",
     "type": "OBS",
     "title": "ISM Audit OBS #5 - Sterring Gear pumps",
@@ -2304,7 +2304,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "e85bb984-62ad-4c98-9145-f5e06d222f28",
+    "id": "4749e1a1-102f-47ef-84e2-db4c94223d3e",
     "vessel": "Samson",
     "type": "OBS",
     "title": "ISM Audit OBS #4 - No UKC specified",
@@ -2322,7 +2322,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "ee4eb0ba-3dde-4e27-b397-85cc87b32da8",
+    "id": "c329ab87-8479-4ce3-99ee-015e15ebbcb9",
     "vessel": "Samson",
     "type": "OBS",
     "title": "ISM Audit OBS #3 - Standing Orders",
@@ -2340,7 +2340,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "a58b7613-4307-4c27-ba82-223f1f9bb41c",
+    "id": "88361a14-5572-4460-964e-a9ebc152a7ba",
     "vessel": "Samson",
     "type": "OBS",
     "title": "ISM Audit OBS # 2 - Risk Assessments.",
@@ -2358,7 +2358,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "ee97d5e8-af9a-4e0e-be67-dcc4301879c3",
+    "id": "558026c6-7bc6-4616-8c6c-4bc4302e903a",
     "vessel": "Samson",
     "type": "OBS",
     "title": "ISM Audit OBS #1 - Nautical publicatios outdated.",
@@ -2376,7 +2376,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "432e304e-adfe-487f-b97a-ed9f635ebd99",
+    "id": "3acd81e2-e18d-494e-8741-0bb1e7ca6dae",
     "vessel": "Samson",
     "type": "NC",
     "title": "ISM Audit NC #4 - Material Data SHeets",
@@ -2394,7 +2394,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "67892466-ca20-48d3-907a-e32975ed9d71",
+    "id": "0727b5d2-4175-48a5-8b0e-e8c7a7ee0792",
     "vessel": "Samson",
     "type": "NC",
     "title": "ISM Audit NC #3 - Emergency Drills",
@@ -2412,7 +2412,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "a204db71-3a4e-4057-86a0-06adf51a55dc",
+    "id": "a78f6ddb-2a2d-4ae9-849e-66fd2049df6a",
     "vessel": "Samson",
     "type": "NC",
     "title": "ISM Audit NC #2 - Immersion suits not inspected",
@@ -2430,7 +2430,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "0f5ce361-441f-476c-a4aa-072f51a5fae0",
+    "id": "b03320cc-c8cb-47cd-902f-0a3c89c85bd7",
     "vessel": "Samson",
     "type": "NC",
     "title": "ISM Audit NC #1 - Expired certifikates",
@@ -2448,7 +2448,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "196a2b9b-bc72-498c-96cc-910c937202df",
+    "id": "5ab3864f-c80c-40e7-8ade-a7f2c329d747",
     "vessel": "Samson",
     "type": "NC",
     "title": "Gear PS",
@@ -2466,7 +2466,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "18a4f509-ff38-469e-bb03-a704b5bc0053",
+    "id": "7a6eef1e-29f0-48c6-93ef-078399f0aa74",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Internal Audit leak on the oil pan on stb aux eng",
@@ -2484,7 +2484,7 @@
     "finalManagementComment": "Gaskets changed and case is closed."
   },
   {
-    "id": "e63a1201-06fa-40c1-a3bd-e3651a18821a",
+    "id": "71542dcc-98fd-40bc-9d4e-b10b8cc3f332",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Inernal audit chain lock broken",
@@ -2502,7 +2502,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "7adcb30e-1a44-4c45-9447-30b390d250d3",
+    "id": "db409a8d-7161-4a44-90c9-50a59aa38d7d",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal Audit oIl record and Sludge",
@@ -2520,7 +2520,7 @@
     "finalManagementComment": "The master was instructed to fill out log book as required. All receipts must be kept on board."
   },
   {
-    "id": "331a1886-dc89-4ea8-87c9-eddd62f6651b",
+    "id": "e5860a3f-81e3-489d-9f2a-d66b48421cd9",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal Audit",
@@ -2538,7 +2538,7 @@
     "finalManagementComment": "The lid was fixed and exercised so it won't stuck. Case closed."
   },
   {
-    "id": "61f03ec7-ea3d-47cf-9026-745939800427",
+    "id": "097b7ce8-bb14-41fd-86fb-edfbdcb3ba48",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Earmuffs",
@@ -2556,7 +2556,7 @@
     "finalManagementComment": "Engineers on watch must ensure when taking round trips that this is not acceptable."
   },
   {
-    "id": "97e43f6b-dd92-491a-8e2d-77aa4636a69d",
+    "id": "6afba889-c0b7-4d7b-8325-4ebecce8d248",
     "vessel": "Samson",
     "type": "NC",
     "title": "Broken leg",
@@ -2574,7 +2574,7 @@
     "finalManagementComment": "Corrective actions accepted. Case closed."
   },
   {
-    "id": "a28da879-6fd5-4fe1-91ae-85ee5c58fcaf",
+    "id": "4f01bc35-0965-48db-9e84-e0916620208b",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Alarm bell",
@@ -2592,7 +2592,7 @@
     "finalManagementComment": "Corrective actions accepted. Captain to ensure that this is followed up."
   },
   {
-    "id": "90d2b8fd-fe50-400d-a527-ecbd5309c10a",
+    "id": "5e6124f1-6a40-4341-b8fc-73a137e11380",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Oilspill",
@@ -2610,7 +2610,7 @@
     "finalManagementComment": "Corrective actions accepted. C/E to ensure that this is followed up."
   },
   {
-    "id": "4ab08037-63c3-45d8-9271-9c605ae73b00",
+    "id": "2655cb51-6351-4d87-988f-7211ce9550d5",
     "vessel": "Samson",
     "type": "NC",
     "title": "Near Accident",
@@ -2628,7 +2628,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "7fe7e85f-59a9-4b2d-a14c-e03ab0c95dcd",
+    "id": "2cffbbfd-1e54-401e-b044-8ee472f1dd6a",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Oil spill",
@@ -2646,7 +2646,7 @@
     "finalManagementComment": "Closed"
   },
   {
-    "id": "0b51191e-c38f-455d-8962-5a98df26dfb6",
+    "id": "471841e6-a58e-4b33-8ffa-dd48375c8f57",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal Audit 12.06.23",
@@ -2664,7 +2664,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "5eaef29d-5799-4eee-a28c-20961ecda7a0",
+    "id": "881074df-6c3b-4d5c-8599-2b75273f005d",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Internal Audit 12.06.23",
@@ -2682,7 +2682,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "1f8bf8a5-527d-4934-840c-2e890f719d18",
+    "id": "933076cc-3df9-43b0-901b-ea5613bbd136",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal Audit 12.06.23",
@@ -2700,7 +2700,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "77ac2061-dd41-47c5-922d-060200de9e7c",
+    "id": "617d2660-64d1-47d2-92c2-74ecd6c01f70",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal audit 12.06.23",
@@ -2718,7 +2718,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "0309d568-d949-424a-b6a4-aae7f5ff5dfe",
+    "id": "92aa6307-ed95-4b55-9362-2feba3077709",
     "vessel": "Samson",
     "type": "NC",
     "title": "Poor followup of NC´s",
@@ -2736,7 +2736,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "b770fef5-625c-47a4-a60b-83edba467023",
+    "id": "0cf0064a-072e-4515-b840-acbec439f103",
     "vessel": "Samson",
     "type": "NM",
     "title": "Balck out of Main engines",
@@ -2754,7 +2754,7 @@
     "finalManagementComment": "Noted. NM closed."
   },
   {
-    "id": "fc6982c3-89d6-4120-b16e-afd9c185e72b",
+    "id": "15b33805-14f7-434b-8adb-8463d9d9f12f",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Pump in front of the escape ladder.",
@@ -2772,7 +2772,7 @@
     "finalManagementComment": "Rectified - NC closed."
   },
   {
-    "id": "a400809c-ebe4-4af5-a449-7a3e063b1c9c",
+    "id": "4d99be69-12fe-4148-a0e6-d8d596aecada",
     "vessel": "Samson",
     "type": "NM",
     "title": "Deformation of box for Emergency Fire Pump",
@@ -2790,7 +2790,7 @@
     "finalManagementComment": "Box repaired - NC closed."
   },
   {
-    "id": "36e92884-3cdf-42e0-9bbf-60ddbd382292",
+    "id": "81917444-86ce-4f9f-959e-2150d8642b52",
     "vessel": "Samson",
     "type": "NM",
     "title": "Sea water in motor oil on Emergency Fire Pump",
@@ -2808,7 +2808,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "ee7a2644-a2f3-4720-b60b-eadbb0e1697c",
+    "id": "c2157d51-2e92-4e34-944b-7f8a5576c364",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Proper communication when outside land-based Internet.",
@@ -2826,7 +2826,7 @@
     "finalManagementComment": "As long as the vessel is operarting in Faroe Islands - there's good internet connection."
   },
   {
-    "id": "c4e41062-8029-4ac5-9696-dc9b360adc42",
+    "id": "94ccd5be-dba4-43b0-be4d-4e18a0dd78a5",
     "vessel": "Samson",
     "type": "NC",
     "title": "Search Lights Aft out of order.",
@@ -2844,7 +2844,7 @@
     "finalManagementComment": "It has been decided that one search light is sufficient. NC Closed."
   },
   {
-    "id": "03747a66-b2e1-4116-bcad-c7f1750c0186",
+    "id": "5e21c52c-2f30-4159-b872-0f6eab9be22f",
     "vessel": "Samson",
     "type": "NM",
     "title": "Salt water leakage on bridge-roof",
@@ -2862,7 +2862,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "01e6ceb3-8f63-450d-89a0-ca034bb57032",
+    "id": "ccbdac94-7d41-4114-9020-6dad4461aaf3",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Internal Audit Recommendation 2",
@@ -2880,7 +2880,7 @@
     "finalManagementComment": "The vessel is equipped with one LT 3100 GMDSS stations which can connect to the internet - limited bandwidth though."
   },
   {
-    "id": "92552804-af76-4009-bd5b-b7df5d8f7936",
+    "id": "7aac09b1-5b58-423c-a4a7-473f9e62f797",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Internal Audit Recommendation 1",
@@ -2898,7 +2898,7 @@
     "finalManagementComment": "A system is now in use, case closed."
   },
   {
-    "id": "640c5b80-4b15-42ae-81b5-f29d92cb7351",
+    "id": "46613fd9-692d-47b8-b9e5-97992d061dc9",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Internal Audit Observation #5",
@@ -2916,7 +2916,7 @@
     "finalManagementComment": "Rectified, and closed."
   },
   {
-    "id": "1ece87ab-2977-4f76-83ae-daa27f48a837",
+    "id": "f2902947-e950-45a3-9740-9ca625486765",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Internal Audit Observation #4",
@@ -2934,7 +2934,7 @@
     "finalManagementComment": "Rectified, and closed."
   },
   {
-    "id": "65c6770b-0309-4d6f-8fc0-f89349003750",
+    "id": "63ff26ea-89b2-4be9-b369-ba76d37c9417",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Internal Audit Observation #3",
@@ -2952,7 +2952,7 @@
     "finalManagementComment": "Rectified, and closed."
   },
   {
-    "id": "d24a4360-07fa-4ce2-a4f0-5f302c2842d8",
+    "id": "9e7c3495-518b-4d06-8077-6466fa4dee7c",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Internal Audit Observation #2",
@@ -2970,7 +2970,7 @@
     "finalManagementComment": "Rectified, and closed."
   },
   {
-    "id": "12bf7f5b-07e1-48cd-beee-597dbaf5e155",
+    "id": "6e97576f-f2f4-45b8-b3aa-a0d82cabb8a9",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal Audit Observation #1",
@@ -2988,7 +2988,7 @@
     "finalManagementComment": "Rectified, and closed."
   },
   {
-    "id": "4983a03b-eb53-4659-84ed-3cf85d8d8a2e",
+    "id": "551c17be-9e06-40ef-b1f6-85c04b187ace",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal Audit 03.03.2022 - NC #2",
@@ -3006,7 +3006,7 @@
     "finalManagementComment": "Rectified, and closed."
   },
   {
-    "id": "e9e5f0f3-0c5a-45ca-9d3c-0629d0bba739",
+    "id": "924e4f2e-c178-4bc1-9f7c-c1cb685b7361",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal Audit 03.03.2022 - NC #1",
@@ -3024,7 +3024,7 @@
     "finalManagementComment": "Rectified, and closed."
   },
   {
-    "id": "98fc8df6-1f5a-4c47-8993-2e95c365475b",
+    "id": "02460840-7d57-4b31-b20c-8070f71e1425",
     "vessel": "Samson",
     "type": "NC",
     "title": "FIFI Engine",
@@ -3042,7 +3042,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "a4ae9ba9-9c01-410f-8b6a-7cf9f98b13e9",
+    "id": "1fef4d1e-3c58-4c16-8c80-a05aa0f79453",
     "vessel": "Samson",
     "type": "NC",
     "title": "Search light",
@@ -3060,7 +3060,7 @@
     "finalManagementComment": "SeCloesed upon agreement with crew."
   },
   {
-    "id": "0d5b27e0-babd-4dad-aee7-eb0640c699e1",
+    "id": "0522fbdf-0d0f-41ed-9f79-e31d21e0f78a",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Clutch in PS gear + controlling rpm.",
@@ -3078,7 +3078,7 @@
     "finalManagementComment": "Rectified - closed."
   },
   {
-    "id": "9231022d-2cf1-44e6-b46f-b5543f2fd2c4",
+    "id": "75b082d0-139e-4925-bb58-ef5a14d67b5f",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Sounding pipe for tank no 5",
@@ -3096,7 +3096,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "2a1fccb2-3221-4a4d-91c5-8a26cd5ccc64",
+    "id": "a65b7cc7-4b5c-47b8-8493-e4ce73d86301",
     "vessel": "Samson",
     "type": "NM",
     "title": "Emergency hatch blocked",
@@ -3114,7 +3114,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "d6035379-49fc-40fb-8825-749fba89ee4b",
+    "id": "ddde4b11-3a56-4125-a7d1-04129c00c03f",
     "vessel": "Samson",
     "type": "NC",
     "title": "NC from ISM/MLS survey by class",
@@ -3132,7 +3132,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "3eed5356-6a70-4b16-ae05-1aa7eb257617",
+    "id": "123bab7f-0cc5-48ba-ba0e-8f9d11f40d08",
     "vessel": "Samson",
     "type": "NC",
     "title": "NC from ISM/MLS survey by class",
@@ -3150,7 +3150,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "579ebf99-c99c-44fb-9ec6-ac336e412107",
+    "id": "55d80d46-27da-40b9-aa7b-fabb552eb20e",
     "vessel": "Samson",
     "type": "NC",
     "title": "NC from ISM/MLS survey by class",
@@ -3168,7 +3168,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "60392e0e-d5ff-4e50-8d97-3091182cca85",
+    "id": "2e4fbec0-b612-48c5-9355-2456f89d3e7a",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal audit ISM",
@@ -3186,7 +3186,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "1041940c-0971-442b-8f70-3727d2312b64",
+    "id": "9fa08331-8879-46ff-b73b-7b0a735192d3",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Internal audit Samson",
@@ -3204,7 +3204,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "0908e586-45e2-43d0-a8fb-2e891260bdff",
+    "id": "fd414b80-c5d2-42b5-b927-895f5b4e359a",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Internal audit ISM",
@@ -3222,7 +3222,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "5840421a-0b1b-461d-803f-98622ed67553",
+    "id": "d656a4d0-4f8f-46ce-9028-257b4a85be46",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Internal Audit ISM",
@@ -3240,7 +3240,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "6ab3ea79-cff1-469e-8a86-e92a372aaba0",
+    "id": "0e7fa79f-d5d4-43fe-b40c-e462f087a5ce",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Internal Audit ISM",
@@ -3258,7 +3258,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "b996b160-fcbd-47a2-bd22-0cb12104970f",
+    "id": "093e2bee-aeef-45fa-965f-c840adb9e7c2",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Internal Audit ISM",
@@ -3276,7 +3276,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "9ee34b32-4e3e-4bb0-91e4-f5ffa06a8355",
+    "id": "87e30c7e-c922-4901-be07-4616ab3db216",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal audit ISM",
@@ -3294,7 +3294,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "d3754166-9cc6-4d40-ad06-4de8ff5a9876",
+    "id": "87d0554d-1944-407b-a2a7-36ee178d5ff0",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal audit ISM",
@@ -3312,7 +3312,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "78465622-3c0f-41e1-9e49-5dfb8a7b32f6",
+    "id": "ef0c2e38-2bad-44ce-9677-e3dd11dd86d1",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal audit ISM",
@@ -3330,7 +3330,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "85d2930e-4fd4-447c-a1c8-f6b1be29c34b",
+    "id": "5850eb69-0549-4932-b447-1146bc211904",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal Audit",
@@ -3348,7 +3348,7 @@
     "finalManagementComment": "Critical Equipment inserted in MArad, NC closed."
   },
   {
-    "id": "eef0252e-bfd1-4970-97bd-f0d3417021d4",
+    "id": "84284df9-1329-48e6-a800-d774ec0e1665",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal audit ISM",
@@ -3366,7 +3366,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "6309f4be-bbcd-4c01-9607-d4e694b684f3",
+    "id": "9f7e245f-8e16-4aac-b698-56b47bfed455",
     "vessel": "Samson",
     "type": "NC",
     "title": "Internal audit ism",
@@ -3384,7 +3384,7 @@
     "finalManagementComment": "Rectified - and closed."
   },
   {
-    "id": "79fcefa8-e1b2-4fd3-8552-826a959be3e9",
+    "id": "7f5379fa-b705-43b4-9460-ebea61b87385",
     "vessel": "Samson",
     "type": "NC",
     "title": "Comms issue",
@@ -3402,7 +3402,7 @@
     "finalManagementComment": "The VHF has been relocated further away from the sticks. Case closed."
   },
   {
-    "id": "7cfc506f-875c-4207-9b91-bb781e2a8944",
+    "id": "937968f0-49b9-4cd3-9f85-a954e8852998",
     "vessel": "Samson",
     "type": "NM",
     "title": "Cooling ME PS",
@@ -3420,7 +3420,7 @@
     "finalManagementComment": "Corrective actions accepted - Well done!"
   },
   {
-    "id": "d65220ec-60f9-4a04-95eb-a2b1b323212c",
+    "id": "e5dcb8f6-9ab5-45fc-b877-c31e827c223b",
     "vessel": "Samson",
     "type": "NC",
     "title": "Landstrøm og generator ind på tavlen samtidig",
@@ -3438,7 +3438,7 @@
     "finalManagementComment": "Rectified - case closed."
   },
   {
-    "id": "d4e530ed-7bc4-46d9-9eac-c6619314286d",
+    "id": "5f38eaba-d63e-4ce2-9af4-7fc0b9a86789",
     "vessel": "Samson",
     "type": "NM",
     "title": "Steering",
@@ -3456,7 +3456,7 @@
     "finalManagementComment": "Repaired - closed."
   },
   {
-    "id": "f9aaf69c-5038-46a5-b85e-1510be12dc50",
+    "id": "6fdb3c9f-3c26-409d-9868-e849706f5e88",
     "vessel": "Samson",
     "type": "NM",
     "title": "Starting FiFi pump when lying alongside.",
@@ -3474,7 +3474,7 @@
     "finalManagementComment": "Procedures received - case closed"
   },
   {
-    "id": "cc63f307-0610-4e53-bc32-a7af6822beb3",
+    "id": "71b47bd9-1147-452b-b996-af9f68e8242e",
     "vessel": "Samson",
     "type": "OBS",
     "title": "Deck surface, main deck",
@@ -3492,7 +3492,7 @@
     "finalManagementComment": "Rectified - and closed"
   },
   {
-    "id": "969a6fd8-4060-4c41-9011-2e1755ce28e9",
+    "id": "9322cb5d-e9d5-4cb8-a6df-d998f177a114",
     "vessel": "Herkules",
     "type": "NC",
     "title": "Not compliant with MLC",
@@ -3510,7 +3510,7 @@
     "finalManagementComment": "Owner is well informed numbers of time regarding this situation. Despite that we are pushing him to resolve the salaries."
   },
   {
-    "id": "f127910c-7cdf-44a3-82d8-901e6fe5c900",
+    "id": "f9f0f518-ed39-40bb-a216-1251cee846f0",
     "vessel": "Herkules",
     "type": "OBS",
     "title": "Towing hook",
@@ -3528,7 +3528,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "99ca8613-de7b-49f7-82d1-a50d71894ff5",
+    "id": "2185804b-ac7d-4b81-a793-948fcdc5c953",
     "vessel": "Herkules",
     "type": "NC",
     "title": "Key for fire hose coupling",
@@ -3546,7 +3546,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "133ca7d7-ee3d-4b0f-9256-7c429841d65f",
+    "id": "030032c8-33ed-4633-9d3b-d990b415eecc",
     "vessel": "Herkules",
     "type": "OBS",
     "title": "Sprinklers for windows on bridge",
@@ -3564,7 +3564,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "eefa1c06-d316-4b1c-ae3e-e88ab37739c4",
+    "id": "1084dab7-86c0-4692-a123-aa4736257ab2",
     "vessel": "Herkules",
     "type": "NC",
     "title": "Satellite and Magnetic Compass",
@@ -3582,7 +3582,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "b1b3ae44-c6c3-4a4a-977e-c3b1c55baf7f",
+    "id": "e28b3ae2-f97f-4dd1-9d32-3b311fa2f761",
     "vessel": "Herkules",
     "type": "OBS",
     "title": "Gangway",
@@ -3600,7 +3600,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "ba98d420-8b44-45d7-86b7-b9ff0ceddea1",
+    "id": "dde561c7-3da0-41a5-a078-fe7675e50559",
     "vessel": "Herkules",
     "type": "OBS",
     "title": "Rescue Sling",
@@ -3618,7 +3618,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "f4f52490-c40a-40d1-8cc3-69a028a369ab",
+    "id": "121561b0-1804-49de-b9ac-a9bdbb4d1223",
     "vessel": "Herkules",
     "type": "OBS",
     "title": "Emergency Hatch covered with plastic",
@@ -3636,7 +3636,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "87b2bc62-af43-4f2a-be40-e8772f6bcb3d",
+    "id": "01fb2816-3065-4583-b317-d36e93cd7988",
     "vessel": "Herkules",
     "type": "NC",
     "title": "NC001",
@@ -3654,7 +3654,7 @@
     "finalManagementComment": "Medical chest certificate renewed."
   },
   {
-    "id": "b661f3ce-b7e5-40c4-94f9-5f3067045304",
+    "id": "32b28411-32a6-4d0c-a051-0195ecccdd3e",
     "vessel": "Herkules",
     "type": "NC",
     "title": "Crew working",
@@ -3672,7 +3672,7 @@
     "finalManagementComment": "Master to ensure that corrective action are followed."
   },
   {
-    "id": "78331439-9999-4f67-9c39-26622891fb51",
+    "id": "e258d8a7-2f5f-483c-9ef2-8f6a351673c0",
     "vessel": "Herkules",
     "type": "NC",
     "title": "PSC-06",
@@ -3690,7 +3690,7 @@
     "finalManagementComment": "All items as per FS plan must be in place. Procedures to be followed."
   },
   {
-    "id": "493c5f96-8f0d-4d42-b978-bb25f589dedd",
+    "id": "86883573-1dbc-4756-8f42-576eb08b6ae7",
     "vessel": "Herkules",
     "type": "OBS",
     "title": "PSC-05",
@@ -3708,7 +3708,7 @@
     "finalManagementComment": "C/E and the crew adjusted the doors so it closes tightly."
   },
   {
-    "id": "dcd5bc38-bff0-4d66-849d-1ee17fd84af8",
+    "id": "5fbb4f72-5132-4f20-9793-383c7d079312",
     "vessel": "Herkules",
     "type": "OBS",
     "title": "PSC-04",
@@ -3726,7 +3726,7 @@
     "finalManagementComment": "Approved."
   },
   {
-    "id": "05aa3591-b77a-41b3-b556-d9332d292b1e",
+    "id": "c2d6af95-a67d-4075-a0eb-112c60afddf1",
     "vessel": "Herkules",
     "type": "NC",
     "title": "PSC-03",
@@ -3744,7 +3744,7 @@
     "finalManagementComment": "Crew was instructed that such actions cannot be performed in any case. All fire detectors must be free from cover."
   },
   {
-    "id": "cd9d0373-b8a3-478b-9d95-e04d5193b348",
+    "id": "9c83c4f4-9e14-4d7b-b8cf-c49360940d14",
     "vessel": "Herkules",
     "type": "NC",
     "title": "PSC-02",
@@ -3762,7 +3762,7 @@
     "finalManagementComment": "IMO sign was requested and ordered by Master, will be delivered in Stavanger."
   },
   {
-    "id": "91f9a8bd-2e3b-460e-9a1f-e386e7783b87",
+    "id": "0a5d60e7-4a3f-4731-9c7e-ad1385309e39",
     "vessel": "Herkules",
     "type": "NC",
     "title": "PSC-01",
@@ -3780,7 +3780,7 @@
     "finalManagementComment": "Approved."
   },
   {
-    "id": "6877bcef-ceed-44ad-b3a8-e4e4601081ef",
+    "id": "68b86d2d-f821-4914-a2b1-4b3e4c2a4b82",
     "vessel": "Argus",
     "type": "NC",
     "title": "Non-compliance PWOM",
@@ -3798,7 +3798,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "3ee9b7b8-49aa-4704-b0c1-1286fcf05c08",
+    "id": "2410e172-5a17-43fe-a06a-048e18636e86",
     "vessel": "Argus",
     "type": "NC",
     "title": "Obsolete document - MEP",
@@ -3816,7 +3816,7 @@
     "finalManagementComment": "Case will be closed when MEP will be updated."
   },
   {
-    "id": "f5a13277-8d68-470a-b59a-060a70cc630d",
+    "id": "ca86bfc3-4d89-431f-9980-5fef917c1813",
     "vessel": "Argus",
     "type": "NC",
     "title": "Defective Immersion Suits",
@@ -3834,7 +3834,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "1cd980cd-258a-4f2e-9a1b-64e339623f16",
+    "id": "b70a5608-2bee-48fd-b15f-63756ebe9e02",
     "vessel": "Argus",
     "type": "NC",
     "title": "Loss of Access to MARAD (PMS)",
@@ -3852,7 +3852,7 @@
     "finalManagementComment": "We constantly reminding owenr to reinstate the MARAD and pay overdues. NC will be closed when MARAD lisense will be renewed."
   },
   {
-    "id": "a81136ca-2089-4e3b-ad1e-ad36025381f1",
+    "id": "cddd9c2a-67f4-4201-afd3-b8f4d8885189",
     "vessel": "Argus",
     "type": "NC",
     "title": "Discrepancies in Garbage Management Plan (GMP)",
@@ -3870,7 +3870,7 @@
     "finalManagementComment": "Revision will be made"
   },
   {
-    "id": "4dfce70c-9832-439c-bb2b-7168269ed802",
+    "id": "5901dcac-5d20-4246-a2f7-370a0924dfe6",
     "vessel": "Argus",
     "type": "OBS",
     "title": "REC 26-02 Cleanliness in ER can be improved.",
@@ -3888,7 +3888,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "268ed0d1-b59a-4de3-a118-c16c1342b374",
+    "id": "ecf0dbfb-f1cd-426e-a00d-ca7f82ced76c",
     "vessel": "Argus",
     "type": "OBS",
     "title": "REC 26-01 Medicine in hospital not sorted out",
@@ -3906,7 +3906,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "3ac084e8-67ba-4ec3-b680-a44fd14ade48",
+    "id": "1a1506d4-6bbd-4bde-86df-278b8f2ea2c6",
     "vessel": "Argus",
     "type": "NC",
     "title": "NC 26-05 Salaries are late (Owner)",
@@ -3924,7 +3924,7 @@
     "finalManagementComment": "We urged owner to pay the salaries within one month. Owner has now big issues with payments, due to 3 vessels being stopped in operations and in docked. If salaries will not be paid, we will take decision on next action. Salaries are paid up to February'26 Salaries settled up."
   },
   {
-    "id": "fbe80d45-a98b-4288-9184-eec9b0f207ba",
+    "id": "40784492-faba-42be-a85b-92b6d2c435f1",
     "vessel": "Argus",
     "type": "NC",
     "title": "NC 26-04 Petrol/Diesel stored in ventilation room",
@@ -3942,7 +3942,7 @@
     "finalManagementComment": "We have instructed the crew to move the tanks out of the ventilation room, because gases can escape and go inside the ventilation system. Ventilation locker cleaned out from gasoline container and other unnecessary items, the gasoline stored in helicopter fuel pump room. Evidence provided."
   },
   {
-    "id": "4a567c1c-1d1f-4186-b5fb-b74de5cd329d",
+    "id": "a26add61-2750-4ef8-b810-757aa1c59d04",
     "vessel": "Argus",
     "type": "NC",
     "title": "NC 26-03 Freezer temperature not monitored",
@@ -3960,7 +3960,7 @@
     "finalManagementComment": "We have instructed cook that he needs to monitor temperature on freezers/fridges daily and log it on the checklist. Cook is now monitoring the temperature of the fridges/freezers. Evidence provided."
   },
   {
-    "id": "a728801e-3d15-440e-b32e-5cf4f26fbbb9",
+    "id": "643f28c7-af8d-4420-87ea-4dd046588eb7",
     "vessel": "Argus",
     "type": "NC",
     "title": "NC 26-02 SSP not in place",
@@ -3978,7 +3978,7 @@
     "finalManagementComment": "We instructed Captain that SSP must be in secure locked place, in captain's cabin, due to the confidential information. SSP has been put in the ships safe. Evidence provided."
   },
   {
-    "id": "4aef93e9-0480-4809-8f1d-b95257062ef7",
+    "id": "ff9e623a-7c97-4a8e-9663-27cfd8f11f53",
     "vessel": "Argus",
     "type": "NC",
     "title": "NC 26-01 Rest hours",
@@ -3996,7 +3996,7 @@
     "finalManagementComment": "Captain must ensure that rest hours reflects actual rest. Records of rest hours now filled propely, evidence provided."
   },
   {
-    "id": "9259070f-623b-4445-a7a9-6d20484037da",
+    "id": "f95d6464-3e5d-48fa-9c54-7300aef87da1",
     "vessel": "Argus",
     "type": "NC",
     "title": "Overdue external audit",
@@ -4014,7 +4014,7 @@
     "finalManagementComment": "Vessel is released. Surveys of class will be in Las Palmas. Internal audit scheduled 01.2026"
   },
   {
-    "id": "e0a0ca0c-3999-45d3-ae3a-ccdb8b77696a",
+    "id": "a027620f-3727-4821-8d10-0feaeb28e619",
     "vessel": "Argus",
     "type": "NC",
     "title": "Lifting of heavy items in engine room with expired lifting gear",
@@ -4032,7 +4032,7 @@
     "finalManagementComment": "NC accepted. Although lifting gear was inspected and safe to use, certification had expired and Danish regulations were not met. Gear has now been re-certified and passed inspection. Procedures adjusted to ensure timely re-certification in future."
   },
   {
-    "id": "c4cc5b51-0229-4bda-84df-86e5cef9517f",
+    "id": "d4c5159d-f72a-418b-92df-83b6c757555f",
     "vessel": "Argus",
     "type": "NC",
     "title": "Lifting of machinery equipment",
@@ -4050,7 +4050,7 @@
     "finalManagementComment": "NC accepted. Although lifting gear was inspected and safe to use, certification had expired and Danish regulations were not met. Gear has now been re-certified and passed inspection. Procedures adjusted to ensure timely re-certification in future."
   },
   {
-    "id": "db3e510f-f55e-4327-9250-373f4ac7cbdc",
+    "id": "d11b7f5a-bd11-422a-9f2d-afb4ce6b9bbb",
     "vessel": "Argus",
     "type": "NM",
     "title": "Ch.Eng Volodymyr Levchenk ankel acident on the 10th november",
@@ -4068,7 +4068,7 @@
     "finalManagementComment": "Monitoring on confined spaces should be done in adequate intervals, so no loose or dropped items are on the floor. Require the use of appropriate safety footwear and other PPE"
   },
   {
-    "id": "aa470150-e863-4995-a6c4-5f7f5a24620c",
+    "id": "18994d7a-88b1-4e66-be2d-2e511fa62173",
     "vessel": "Argus",
     "type": "OBS",
     "title": "Recomodation 2. Extra Internal Audit on the 3d and 4th of November 2023",
@@ -4086,7 +4086,7 @@
     "finalManagementComment": "number of eye washes reduced to 6"
   },
   {
-    "id": "ff6736a0-9dab-4109-a112-e8fb9266174a",
+    "id": "88a31586-5728-48d2-86bb-a8c65d697f6f",
     "vessel": "Argus",
     "type": "OBS",
     "title": "Recomodation 1.  Extra Internal Audit on the 3d and 4th of November 2023",
@@ -4104,7 +4104,7 @@
     "finalManagementComment": "Done by crew"
   },
   {
-    "id": "f55230bb-a2de-451a-92f0-8d9129f883d5",
+    "id": "a4448612-2e61-45b6-abbe-8ddd5cea32e9",
     "vessel": "Argus",
     "type": "NC",
     "title": "NC 5 Extra Internal Audit on the 3d and 4th of November 2023",
@@ -4122,7 +4122,7 @@
     "finalManagementComment": "New on acquired"
   },
   {
-    "id": "2fc96c42-b665-497c-88dd-1aff16f5c5e6",
+    "id": "e6390829-0812-4a01-a62d-b32176fb27d0",
     "vessel": "Argus",
     "type": "NC",
     "title": "NC 4. Extra Internal Audit on the 3d and 4th of November 2023",
@@ -4140,7 +4140,7 @@
     "finalManagementComment": "Fire plan updated with new crew list"
   },
   {
-    "id": "98a2ed9d-d21d-44b7-9788-84712d39425f",
+    "id": "bb7fc261-b4e1-4a45-89fb-902f71d15a65",
     "vessel": "Argus",
     "type": "NC",
     "title": "NC 3. Extra Internal Audit on the 3d and 4th of November 2023",
@@ -4158,7 +4158,7 @@
     "finalManagementComment": "All eye wash stations renewed"
   },
   {
-    "id": "fd46dc09-39a9-4c45-b484-3942b243a4aa",
+    "id": "09158aea-dfa6-4175-bb5a-fd1872d02da6",
     "vessel": "Argus",
     "type": "NC",
     "title": "NC 2. Extra Internal Audit on the 3d and 4th of November 2023",
@@ -4176,7 +4176,7 @@
     "finalManagementComment": "Done"
   },
   {
-    "id": "a1b06b40-0058-44d8-bca5-bf4f52ef99cc",
+    "id": "2da19e8e-8126-44cf-ba81-4987f0441757",
     "vessel": "Argus",
     "type": "NC",
     "title": "NC 1. Extra Internal Audit on the 3d and 4th of November 2023",
@@ -4194,7 +4194,7 @@
     "finalManagementComment": "NC closed as new gyros was fitted."
   },
   {
-    "id": "29a8381f-48c2-402e-be58-bcd6bb6e2f83",
+    "id": "4dc84a06-a00d-419f-a972-1b9b341e118b",
     "vessel": "Argus",
     "type": "NC",
     "title": "Port State control 19.09.23 DEF 13",
@@ -4212,7 +4212,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "0dddf350-8b09-4090-87df-d55ae29b309a",
+    "id": "15659ea3-77b4-42cd-a0f6-fc5ca817149e",
     "vessel": "Argus",
     "type": "NC",
     "title": "Port State control 19.09.23 DEF 12",
@@ -4230,7 +4230,7 @@
     "finalManagementComment": "Crew must report malfunctions as soon as possible in order to repair these."
   },
   {
-    "id": "71a96b6f-01a0-47e6-aebb-0c00c37b7430",
+    "id": "284be895-4fcf-4858-894b-63254488d29f",
     "vessel": "Argus",
     "type": "NC",
     "title": "Port State control 19.09.23 DEF 11",
@@ -4248,7 +4248,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "120562c6-f875-4bc8-8a14-72ddb477560b",
+    "id": "2f44ee8e-182a-4057-af54-9414d087c10f",
     "vessel": "Argus",
     "type": "NC",
     "title": "Port State control 19.09.23 DEF 10",
@@ -4266,7 +4266,7 @@
     "finalManagementComment": "Crew instructed accordingly, shipping.fo will follow up."
   },
   {
-    "id": "916b690b-3fd6-4b89-825e-563264580dbb",
+    "id": "06dcf3fd-1bdf-47ff-95ed-cb64cc8bb51f",
     "vessel": "Argus",
     "type": "NC",
     "title": "Port State control 19.09.23 DEF 9",
@@ -4284,7 +4284,7 @@
     "finalManagementComment": "Crew instructed accordingly, shipping.fo will follow up."
   },
   {
-    "id": "3c6ac11b-2b45-4c2c-925c-abfe5298de49",
+    "id": "152925c3-fb5b-47e8-b2b7-4ac74522da34",
     "vessel": "Argus",
     "type": "NC",
     "title": "Port State control 19.09.23 DEF 8",
@@ -4302,7 +4302,7 @@
     "finalManagementComment": "Crew instructed to be more observant, shipping.fo will follow up."
   },
   {
-    "id": "0708f577-4854-4669-b40f-cb498a9103da",
+    "id": "bb4ff2f4-0562-4321-983a-316fcd39d9a8",
     "vessel": "Argus",
     "type": "NC",
     "title": "Port State control 19.09.23 DEF 7",
@@ -4320,7 +4320,7 @@
     "finalManagementComment": "Engine crew to follow maintenance and check procedures, shipping.fo will follow up."
   },
   {
-    "id": "9ee724a3-cbad-4798-85ac-b1a017a71c17",
+    "id": "dc55e352-2cba-4ff1-8ee1-44441ae373fd",
     "vessel": "Argus",
     "type": "NC",
     "title": "Port State control 19.09.23 DEF 6",
@@ -4338,7 +4338,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "f73e1734-c571-44ac-a1fb-bbf3119192d4",
+    "id": "3ab6a159-11ab-4169-86ea-bc413b09a3ae",
     "vessel": "Argus",
     "type": "NC",
     "title": "Port State control 19.09.23 DEF 5",
@@ -4356,7 +4356,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "835037f8-449a-4e5e-93bb-5f5d38e039d7",
+    "id": "a64b28bf-1724-407e-bd78-b4ebc0fbd14c",
     "vessel": "Argus",
     "type": "NC",
     "title": "Port State control 19.09.23 DEF 4",
@@ -4374,7 +4374,7 @@
     "finalManagementComment": "Crew instructed to dispose of this at regular intervals."
   },
   {
-    "id": "d8a75a38-23b3-43f6-8f71-78407a1d9132",
+    "id": "64117d41-b503-49bc-978f-8ed9dd55d7ab",
     "vessel": "Argus",
     "type": "NC",
     "title": "Port State control 19.09.23 DEF 3",
@@ -4392,7 +4392,7 @@
     "finalManagementComment": "New crew lack of training PSC was informed that the crew is new"
   },
   {
-    "id": "8b4c2b3d-8cf2-4729-adbe-119dab913cf7",
+    "id": "55f47e3e-f4a2-4ae7-97ee-0ebcff764407",
     "vessel": "Argus",
     "type": "NC",
     "title": "Port state control DEF 2",
@@ -4410,7 +4410,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "c2087c99-fe55-42c8-855d-af36498f8dd0",
+    "id": "3f808c57-d1a0-4813-9a48-1fa77c43c3ee",
     "vessel": "Argus",
     "type": "NC",
     "title": "Port state control DEF 1",
@@ -4428,7 +4428,7 @@
     "finalManagementComment": "More care from the crew’s side, shipping.fo will follow up"
   },
   {
-    "id": "3a80449e-b6eb-44fc-b16d-8d2882decff3",
+    "id": "eabf9795-19cc-45f4-a6fe-6f45033a3e65",
     "vessel": "Argus",
     "type": "OBS",
     "title": "Internal Audit Observation #1 - 10",
@@ -4446,7 +4446,7 @@
     "finalManagementComment": "We will follow up on Observations at the next visit on board."
   },
   {
-    "id": "df43edd2-573d-4e18-8724-12894ca3a0cf",
+    "id": "29176753-1b6e-4be2-a253-0fd3bb117e85",
     "vessel": "Argus",
     "type": "OBS",
     "title": "Internal Audit REC #1",
@@ -4464,7 +4464,7 @@
     "finalManagementComment": "NC closed."
   },
   {
-    "id": "094bd99e-cb3b-4925-b614-09cad3592370",
+    "id": "ab37b03a-22d0-4458-b86e-d2571a07cecd",
     "vessel": "Argus",
     "type": "NC",
     "title": "Internal Audit NC #6",
@@ -4482,7 +4482,7 @@
     "finalManagementComment": "NC closed - will be followed up."
   },
   {
-    "id": "e3e91f0b-6065-4139-b3bd-e0a1dd202115",
+    "id": "3a2761a2-8f97-4d33-b3af-69b74fa2a8eb",
     "vessel": "Argus",
     "type": "NC",
     "title": "Internal Audit NC #5",
@@ -4500,7 +4500,7 @@
     "finalManagementComment": "NC closed - but will be followed up."
   },
   {
-    "id": "93f2401a-3498-4f12-b917-ea80e7429eb3",
+    "id": "6b7dc002-b3f4-4369-85b0-251279930bf9",
     "vessel": "Argus",
     "type": "NC",
     "title": "Internal Audit NC #4",
@@ -4518,7 +4518,7 @@
     "finalManagementComment": "NC closed."
   },
   {
-    "id": "1eacbb46-730e-4726-9afa-015960d43630",
+    "id": "feb6f593-bea5-4584-b3bb-d254246889ef",
     "vessel": "Argus",
     "type": "NC",
     "title": "Internal Audit NC #3",
@@ -4536,7 +4536,7 @@
     "finalManagementComment": "NC closed."
   },
   {
-    "id": "60f294db-6a5e-4a07-ab63-078b0ccb9252",
+    "id": "58e803d7-2261-4ae9-bac4-28b12773f438",
     "vessel": "Argus",
     "type": "NC",
     "title": "Internal Audit NC #2",
@@ -4554,7 +4554,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "b6ff519e-40de-4cf1-98e2-7b6c3ffce094",
+    "id": "64fffaf3-6351-4b47-9f13-130a452eb112",
     "vessel": "Argus",
     "type": "NC",
     "title": "Internal Audit NC #1",
@@ -4572,7 +4572,7 @@
     "finalManagementComment": "Crew are following procedures - case closed."
   },
   {
-    "id": "12ccf562-dead-47ee-8fab-e37fbeeb572b",
+    "id": "3b6b01ef-577e-4cdc-9788-772ce8c9c99e",
     "vessel": "Argus",
     "type": "NC",
     "title": "External MLC Inspection - DEF. 1 - Paint and Chemicals on board.",
@@ -4590,7 +4590,7 @@
     "finalManagementComment": "Sanitation of chemicals carried out - case closed."
   },
   {
-    "id": "9aeabbee-0d34-4829-80c9-ba3ec4f1a306",
+    "id": "4fe06638-8ec0-43c6-b8f2-3224f0339893",
     "vessel": "Argus",
     "type": "NC",
     "title": "External ISM Audit - NC 2 - Minimum Safe Manning Dokument not covering operation Area",
@@ -4608,7 +4608,7 @@
     "finalManagementComment": "Both office and vessel will check certificates etc. more carefully in the future."
   },
   {
-    "id": "8f211f9e-e94e-4524-ac2f-cc8da065dbfb",
+    "id": "5ccf0f95-654f-4eef-8fe4-7d701fc9bfa9",
     "vessel": "Argus",
     "type": "NC",
     "title": "External ISM Audit - NC 1 - Audit not performed timely.",
@@ -4626,7 +4626,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "b2f61522-31e2-4c17-ab60-ec37459dad9f",
+    "id": "52cc9571-098a-4d1f-abf0-dd4fad3ad00b",
     "vessel": "Argus",
     "type": "NC",
     "title": "PSC 03.06.2022 - Deficiency 8.",
@@ -4644,7 +4644,7 @@
     "finalManagementComment": "Engineers instructed accordingly."
   },
   {
-    "id": "6df80014-b7f5-40c1-ba42-0676fd6f1b48",
+    "id": "6cea67be-d3e5-47f1-8685-d1ef77eba9a9",
     "vessel": "Argus",
     "type": "NC",
     "title": "PSC 03.06.2022 - Deficiency 7.",
@@ -4662,7 +4662,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "a4d33215-3242-4d38-9552-c518b51b27c4",
+    "id": "b4fecbf7-0829-4e7d-9fa7-57355029a0a9",
     "vessel": "Argus",
     "type": "NC",
     "title": "PSC 03.06.2022 - Deficiency 6.",
@@ -4680,7 +4680,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "50648cef-b96f-456d-a241-3c45c8c1b3c8",
+    "id": "f7ea0433-e00e-4901-a55a-b8ff7b1a5550",
     "vessel": "Argus",
     "type": "NC",
     "title": "PSC 03.06.2022 - Deficiency 5.",
@@ -4698,7 +4698,7 @@
     "finalManagementComment": "Rectified before departure."
   },
   {
-    "id": "c4a26e1b-1d2f-439b-a145-cfcc23f7cd15",
+    "id": "428b7833-b159-4440-b274-dc2de5e82ee3",
     "vessel": "Argus",
     "type": "NC",
     "title": "PSC 03.06.2022 - Deficiency 4.",
@@ -4716,7 +4716,7 @@
     "finalManagementComment": "Rectified before departure."
   },
   {
-    "id": "37d3e2dd-76bb-46c2-8333-bbfda3256aea",
+    "id": "2d4d40e9-9848-4289-9bd3-d021ffee09b8",
     "vessel": "Argus",
     "type": "NC",
     "title": "PSC 03.06.2022 - Deficiency 3.",
@@ -4734,7 +4734,7 @@
     "finalManagementComment": "Rectified before departure."
   },
   {
-    "id": "1afb57cc-b8ce-4ce4-9fff-c30ed6c8026e",
+    "id": "035041c5-275f-4ca0-bb73-be3175330307",
     "vessel": "Argus",
     "type": "NC",
     "title": "PSC 03.06.2022 - Deficiency 2.",
@@ -4752,7 +4752,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "eb9e8cc7-a3f5-41fc-b764-ae3679aaa6f6",
+    "id": "94d06eff-8571-43f0-9eae-2b5784c7b3f3",
     "vessel": "Argus",
     "type": "NC",
     "title": "PSC 03.06.2022 - Deficiency 1.",
@@ -4770,7 +4770,7 @@
     "finalManagementComment": "Procedures followed - NC closed"
   },
   {
-    "id": "5e5d3bda-f38b-4be5-a700-2e0536e5c64a",
+    "id": "83040887-eeb0-408d-97ec-b8128aa8f878",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "NC 26-01 Freezer temperature not monitored",
@@ -4788,7 +4788,7 @@
     "finalManagementComment": "Captain to ensure that procedure and instructions are followed. Logs provided. Case closed."
   },
   {
-    "id": "e6814189-79ee-456b-a5ff-d62279904759",
+    "id": "14152b96-763a-44bd-bd95-74bd39bc48c4",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "Overdue internal audit",
@@ -4806,7 +4806,7 @@
     "finalManagementComment": "Audit performed on 30.01.2026"
   },
   {
-    "id": "3b813090-e0b3-4c23-bf61-69933db07998",
+    "id": "09b4a4d1-aee5-4e88-9be6-fd1b26a0499a",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "Freestanding cooker",
@@ -4824,7 +4824,7 @@
     "finalManagementComment": "New electric stove installed."
   },
   {
-    "id": "d638ae69-4374-4b6f-b2b1-916c58bef058",
+    "id": "05c34722-a331-4f09-a865-442805801543",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "Sewage pump",
@@ -4842,7 +4842,7 @@
     "finalManagementComment": "All above is fixed and in satisfactory condition."
   },
   {
-    "id": "b7570c66-cf54-4130-b707-23e99b5a9066",
+    "id": "69031e0e-062c-4e59-8065-abef65653e3a",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "SB/S ME CPP unit fault",
@@ -4860,7 +4860,7 @@
     "finalManagementComment": "Technicion fixed the issues. ME CPP unit working correctly."
   },
   {
-    "id": "ca585aae-a7c0-4c4f-8377-63b769bb5a4e",
+    "id": "48514fed-b375-4d2c-a358-97e3c66f0fc6",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "Fire Alarm system fault",
@@ -4878,7 +4878,7 @@
     "finalManagementComment": "All in order and found satisfactory."
   },
   {
-    "id": "ed5575d0-e25d-4b85-9d69-49fecaea5edb",
+    "id": "76ba1d35-eed0-447d-8e75-3030011caf5f",
     "vessel": "Grettir Sterki",
     "type": "OBS",
     "title": "Internal audit finding #06",
@@ -4896,7 +4896,7 @@
     "finalManagementComment": "C/E was instructed to start doing handover according to the checklist and keep records of it."
   },
   {
-    "id": "c30afa73-0523-46b9-9b71-195d14b39984",
+    "id": "eaed5c59-54ed-43e0-81d1-e33789eff8cb",
     "vessel": "Grettir Sterki",
     "type": "OBS",
     "title": "Internal audit finding #05",
@@ -4914,7 +4914,7 @@
     "finalManagementComment": "Captain was instructed to ensure that checklist be filled up accordingly."
   },
   {
-    "id": "52bbd9a2-de06-4a9f-82a5-2aba7fa26128",
+    "id": "442b17bd-dbb7-4da4-95ec-4e86ddecf247",
     "vessel": "Grettir Sterki",
     "type": "OBS",
     "title": "Internal audit finding #04",
@@ -4932,7 +4932,7 @@
     "finalManagementComment": "Instructed captain to order manual in working language"
   },
   {
-    "id": "35313ce0-1778-4afc-9e6b-e769e380ed79",
+    "id": "5ead9334-2275-4047-9346-14af4dc9dac2",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "Internal audit finding #03",
@@ -4950,7 +4950,7 @@
     "finalManagementComment": "After discussion in the office internaly we have concluded that crew manager must ensure by receiving ir making the interviews with the seafarers before they join onboard."
   },
   {
-    "id": "d3d1f183-160b-4aa5-9d70-455c1eb3f2dd",
+    "id": "28895a62-389a-40cb-8f73-2fc58c7a5251",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "Internal audit finding #02",
@@ -4968,7 +4968,7 @@
     "finalManagementComment": "OWS valve sealed and remark was made in ORB."
   },
   {
-    "id": "571c599e-4c16-4cac-842f-98f388605dde",
+    "id": "c045fb08-ff6d-4a0e-a341-8a51c6bd0192",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "Internal audit finding #01",
@@ -4986,7 +4986,7 @@
     "finalManagementComment": "We have received renewed certificate."
   },
   {
-    "id": "295252b4-256c-4f0c-8c23-499b1d0d68c8",
+    "id": "2006cf35-06b9-4401-a443-ee98db056577",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "NAVTEX",
@@ -5004,7 +5004,7 @@
     "finalManagementComment": "New navtex unit was ordered and installed."
   },
   {
-    "id": "ec5076fe-bcb0-498b-a595-44b9f6033e94",
+    "id": "accbc350-3738-4ace-b5ee-523386f68708",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "PSC finding # 9: Shore based maintenence agreement expired.",
@@ -5022,7 +5022,7 @@
     "finalManagementComment": "Closed - but will be followed up by the management."
   },
   {
-    "id": "0fe99129-f435-4f8b-b4c1-af58aa4d939c",
+    "id": "fcb5b8b2-d135-4ffc-ba78-ef4376b3dc9d",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "PSC finding # 8: The engine room was found in dirty and unorganized condition and the platform was slippery.",
@@ -5040,7 +5040,7 @@
     "finalManagementComment": "Closed - but will be monitored by the management."
   },
   {
-    "id": "299236e3-2416-4f5c-93ad-8a19a43b13eb",
+    "id": "7531c316-6c9e-4e22-9ce3-455efcebacb9",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "PSC finding # 7: No milk was found onboard.",
@@ -5058,7 +5058,7 @@
     "finalManagementComment": "Closed - no furhter action."
   },
   {
-    "id": "33f9dfc3-aa0a-4547-ad9e-d5e8c76a3616",
+    "id": "05633e05-e279-4689-b460-95d82d2653e5",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "PSC finding # 6: Engine room bilges full of oil.",
@@ -5076,7 +5076,7 @@
     "finalManagementComment": "CLosed - but will be followed up in the future."
   },
   {
-    "id": "8be2549b-3615-4517-a251-ed79a56f455c",
+    "id": "1d05dca3-476e-49e0-908a-d2e82896bf06",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "PSC finding #5 - Gauge on steering gear wasted.",
@@ -5094,7 +5094,7 @@
     "finalManagementComment": "Closed - but will be followed by the management."
   },
   {
-    "id": "4af3ef2f-009e-421a-8954-8a22eac95785",
+    "id": "0ae29ff1-b122-44b0-ba30-b28ccfb270b1",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "PSC finding # 4 - Steering gear alarms",
@@ -5112,7 +5112,7 @@
     "finalManagementComment": "Closed - but will be monitored by the management."
   },
   {
-    "id": "0635ad01-585b-4061-ad38-763e5d781db9",
+    "id": "ec329913-a7c2-4aa5-bde7-89cfef99dc67",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "PSC finding #3 - Charts not onboard",
@@ -5130,7 +5130,7 @@
     "finalManagementComment": "Closed, but will be monitored by the management."
   },
   {
-    "id": "b42b2835-c7ec-4aa6-b08f-d0d041fb9801",
+    "id": "19193341-7e82-4b06-8144-f924274f442a",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "PSC Finding # 2: Deck area holed and corroded.",
@@ -5148,7 +5148,7 @@
     "finalManagementComment": "The anchor winch was dismantled, all corroded parts of the deck eas removed, and new syteel plates inserted."
   },
   {
-    "id": "683f9de7-0f2e-40a1-bb2f-80dcf4262a1c",
+    "id": "29139734-28e8-472e-8df2-5a3e70c48168",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "PSC finding #1: Emergency fire pump - not working.",
@@ -5166,7 +5166,7 @@
     "finalManagementComment": "Closed - but will be followed up by the management."
   },
   {
-    "id": "5a7fb11f-89ca-412a-803e-1dd30d68f3ed",
+    "id": "957febb7-36cf-45e0-a9c7-8b264047e0d4",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "Water ingress to cahin lockers",
@@ -5184,7 +5184,7 @@
     "finalManagementComment": "Closed, but will be followed up by the management."
   },
   {
-    "id": "32a5827d-8867-4965-8784-514a2def748e",
+    "id": "d8528e84-dcce-4bdc-9324-1d4663daaf7c",
     "vessel": "Grettir Sterki",
     "type": "NC",
     "title": "Water ingress in Bow thuster room",
@@ -5202,7 +5202,7 @@
     "finalManagementComment": "Bilge alarm installed"
   },
   {
-    "id": "21522dfe-c909-42d9-bb90-711053772555",
+    "id": "e848ba16-e7c4-463c-a0b6-d6a7a0e13fd0",
     "vessel": "Selvik Ice",
     "type": "NC",
     "title": "Cargo Drain Tank – High-Level Alarm Malfunction",
@@ -5220,7 +5220,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "8ced692a-163c-4817-b790-05a5d772df00",
+    "id": "a4e7fb11-9a05-4d29-83c9-dda018114734",
     "vessel": "Selvik Ice",
     "type": "OBS",
     "title": "SMS gap review – Tanker cargo & navigation procedures (ISM 7 & 11)",
@@ -5238,7 +5238,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "6c1c5135-59cc-45e5-831a-ae649836db23",
+    "id": "8f4a45d2-2c67-478f-90fa-e3b808f73500",
     "vessel": "Selvik Ice",
     "type": "NM",
     "title": "Cargo Hose damage by customer's Bow Thruster 16.10.2026",
@@ -5256,7 +5256,7 @@
     "finalManagementComment": "Report reviewed, thank you to the Master and crew. The cause was FV Holmøy using her bow thruster while connected, and hose slack and manoeuvring limits had not been agreed before the transfer. Remove the damaged hose from service, and replace it or have it pressure-tested, with the certificate sent to the office. The Backstow/STS Checklist and Risk Assessment will be amended to require no thrusters while connected and continuous hose-slack monitoring, and the crew is to be briefed. To be closed when checklist amended."
   },
   {
-    "id": "9d16759e-6f99-4acb-85b2-a3eb408a1829",
+    "id": "8a12d832-c0bb-41fd-baf4-078ec9b00c80",
     "vessel": "Selvik Ice",
     "type": "NM",
     "title": "Breaking of Towing Line during Backstow Operation 16.10.2026",
@@ -5274,7 +5274,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "df68042c-9475-425d-be17-a0c54b3c7b27",
+    "id": "9cc94ee6-23b6-4b0b-b7af-dadd70c86b1e",
     "vessel": "Selvik Ice",
     "type": "NM",
     "title": "Near Miss - Water ingress in GMDSS Battery Locker due to defective hatch cover seals",
@@ -5292,7 +5292,7 @@
     "finalManagementComment": "Near miss reviewed and acknowledged. Good catch during the joint inspection, with prompt and thorough corrective action. Preventive action is accepted: please confirm once the GMDSS battery locker hatch seal is added to the PMS monthly weathertight hatch inspection. Thank you for the good reporting."
   },
   {
-    "id": "89f7e439-b1fd-4f11-a24e-31afbab74706",
+    "id": "232b26fd-9f2b-4a4b-9ec4-3390435ce2be",
     "vessel": "Selvik Ice",
     "type": "NM",
     "title": "DSC VHF Antenna mounting bracket damage",
@@ -5310,7 +5310,7 @@
     "finalManagementComment": "The corrective actions received. The matter may be considered closed from the management side."
   },
   {
-    "id": "dec6ec98-13f0-445e-b809-7c1a44e9d30e",
+    "id": "2ac001e5-53ae-4cd3-b827-58e25993e5b5",
     "vessel": "Selvik Ice",
     "type": "NC",
     "title": "BWTS Container ventilation blockage",
@@ -5328,7 +5328,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "91db3b81-1b4d-48b7-9279-a9704b72f79c",
+    "id": "fea9f6da-95be-4be0-8fbb-33bc7930e510",
     "vessel": "Selvik Ice",
     "type": "NM",
     "title": "Non-Compliance with PPE Requirements During Framo Pump Purging",
@@ -5346,7 +5346,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "437fe8a6-160f-45ae-9282-4aab44c1c622",
+    "id": "e9d2466b-3dc5-4c27-b1c1-32b5733a944a",
     "vessel": "Selvik Ice",
     "type": "NC",
     "title": "Discrepancy in Rest Hours documentation",
@@ -5364,7 +5364,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "200b7500-ad25-4716-ab12-56d6b9100e2f",
+    "id": "4c8fd6dc-37fd-463c-8e95-bb65792ea32f",
     "vessel": "Selvik Ice",
     "type": "NM",
     "title": "Enclosed Space Entering Procedures",
@@ -5382,7 +5382,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "9a0a0cde-82e6-454f-b634-9c1ed5c13c8d",
+    "id": "49b9be30-64fd-40c3-b3eb-2dc8012a7044",
     "vessel": "Selvik Ice",
     "type": "NM",
     "title": "Safety matter during Backstow operation",
@@ -5400,7 +5400,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "f5f412db-2722-4036-ad9d-cb18bb53eab0",
+    "id": "c389927f-6066-45b7-afa7-542fa0d928dd",
     "vessel": "Selvik Ice",
     "type": "NC",
     "title": "NC expired Class certificates",
@@ -5418,7 +5418,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "ea1bf6dc-5637-434b-8a72-9a63b4ac6a03",
+    "id": "9679be68-b062-4586-a7d3-e0e38f21321e",
     "vessel": "Selvik Ice",
     "type": "NC",
     "title": "PSC 26-18408 Paint store",
@@ -5436,7 +5436,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "46476a06-5607-42bb-9d7d-c2bbcfab80d8",
+    "id": "9f7f403d-dfb5-4467-b5f0-f69f8fa391dc",
     "vessel": "Selvik Ice",
     "type": "NC",
     "title": "PSC 26-18401 Medical Equipement",
@@ -5454,7 +5454,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "a5cb2b88-0202-4d15-bdf8-fa192014ee5b",
+    "id": "dcf91bd6-1948-4416-8635-9a633ec2f1b9",
     "vessel": "Selvik Ice",
     "type": "NC",
     "title": "PSC 26-18408 Electrical box",
@@ -5472,7 +5472,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "f08d581a-681c-4bcf-8a38-8c615083f3e8",
+    "id": "70b4c787-2cf5-436a-8d27-53b439e14a50",
     "vessel": "Selvik Ice",
     "type": "NC",
     "title": "Emergency escape hatch from the engine room was found not operational, affecting safe emergency evacuation.",
@@ -5490,7 +5490,7 @@
     "finalManagementComment": "We acknowledge the seriousness of the finding, as emergency escape routes must remain fully operational at all times. The immediate corrective action taken on board is considered appropriate. The emergency escape hatch was repaired and tested, and additional checks of all emergency escape routes were carried out to verify their operational condition. We will add routine checks of emergency exits into PMS to prevent reocurrance."
   },
   {
-    "id": "4b8662be-8b38-407b-a4e9-f9b0511c5979",
+    "id": "68a243e5-c94e-405d-9519-0e49e17832cd",
     "vessel": "Selvik Ice",
     "type": "OBS",
     "title": "REC 01/2026 - Internal Audit",
@@ -5508,7 +5508,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "517cf70f-d34e-477c-a341-1dbfb606791b",
+    "id": "faf5db21-97c3-481a-afa4-ac48ec2382b5",
     "vessel": "Selvik Ice",
     "type": "OBS",
     "title": "OBS 05/2026 - Internal Audit",
@@ -5526,7 +5526,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "8b38311e-6f32-4248-adeb-de62a3136740",
+    "id": "aa85570d-73b7-4b3b-8982-3b42fb0f35d8",
     "vessel": "Selvik Ice",
     "type": "OBS",
     "title": "OBS 04/2026 - Internal Audit",
@@ -5544,7 +5544,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "ad2906b2-f2c1-40d1-bf7f-f2f632336e2a",
+    "id": "efdaefdd-f62e-4556-bd87-43f477dbd675",
     "vessel": "Selvik Ice",
     "type": "OBS",
     "title": "OBS 03/2026 - Internal Audit",
@@ -5562,7 +5562,7 @@
     "finalManagementComment": "Uploaded into SMS and posted on the wall."
   },
   {
-    "id": "4a9c3f2d-d9e9-4f2e-934f-5c71cfde1d65",
+    "id": "8f462ee1-cace-443e-8f0b-ff7a8a820b6a",
     "vessel": "Selvik Ice",
     "type": "OBS",
     "title": "OBS 02/2026 - Internal Audit",
@@ -5580,7 +5580,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "f4d5b918-86ed-46bf-8caa-92562fcbc84a",
+    "id": "6a516eca-7eb3-46b9-a62a-f6d9c61ef0e4",
     "vessel": "Selvik Ice",
     "type": "OBS",
     "title": "OBS 01/2026 - Internal Audit",
@@ -5598,7 +5598,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "b2cfee87-701c-41de-ab52-e8f0ea393c0c",
+    "id": "26a9c8bc-f02e-412e-a6e7-965a0b88e41f",
     "vessel": "Selvik Ice",
     "type": "NC",
     "title": "NC 02/2026 - Internal Audit",
@@ -5616,7 +5616,7 @@
     "finalManagementComment": "We have implemented cargo plan checklists 7-0507I LOADING DISCHARGING BALLAST PLANNING"
   },
   {
-    "id": "06297438-627f-4fa7-a736-189d7e2cd5f7",
+    "id": "959dd918-4546-4e7f-9c63-9df6daab4ba3",
     "vessel": "Selvik Ice",
     "type": "NC",
     "title": "NC 01/2026 - Internal Audit",
@@ -5634,7 +5634,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "5ef2947e-40ad-49bf-ab7c-1405e1c320a7",
+    "id": "e6c9276c-3287-49d0-b9bd-7fcd84108b34",
     "vessel": "Selvik Ice",
     "type": "NM",
     "title": "Near miss Helmsman seat",
@@ -5652,7 +5652,7 @@
     "finalManagementComment": "To be delegated to the ship`s superintendent."
   },
   {
-    "id": "799a5f49-94e4-4e0b-a0fd-c153ede93311",
+    "id": "499483dc-9f38-40cd-a332-3ac1b82a1ac2",
     "vessel": "Selvik Ice",
     "type": "NC",
     "title": "NC 03-26 Tank Monitoring System",
@@ -5670,7 +5670,7 @@
     "finalManagementComment": ""
   },
   {
-    "id": "587bb2bc-92f9-4d81-b746-317a3032c095",
+    "id": "fb97c77b-05e3-4639-a2ad-e5b54158895e",
     "vessel": "Selvik Ice",
     "type": "NC",
     "title": "NC 02-26 SUZUKI DF30A",
@@ -5688,7 +5688,7 @@
     "finalManagementComment": "SOLAS/LSA Code does not explicitly require Teleflex steering. It does not require remote throttle/gear control specifically. It requires the boat to be safe, controllable, and capable of maneuvering effectively Superindendent is responsible to check with owners how they want the boat steering to be made."
   },
   {
-    "id": "01ada775-3158-4900-b8cc-cb4b46cbc694",
+    "id": "f5aecacc-ebca-4a23-b1d9-48dc61bc912b",
     "vessel": "Selvik Ice",
     "type": "NM",
     "title": "AB not wearing a PPE",
@@ -5706,7 +5706,7 @@
     "finalManagementComment": "Management has reviewed the near-miss involving a crew member working on deck without a safety helmet. Although no injury occurred, the situation had the potential to result in serious harm. Immediate corrective actions were taken, including a safety briefing, reinforcement of mandatory PPE requirements, increased supervision, and confirmation that this near-miss will be referred to during upcoming toolbox talks and safety meetings. If near-miss reocurs, verbal warnings may be issued to the crew. The near-miss is considered closed."
   },
   {
-    "id": "58f4c18f-fdd5-454e-8530-8dcc4d8d8aa2",
+    "id": "7ed0edad-928b-4351-a3f8-ae24cbaea433",
     "vessel": "Selvik Ice",
     "type": "NM",
     "title": "ER Hot Water Heaters",
@@ -5724,7 +5724,7 @@
     "finalManagementComment": "Management has reviewed the near-miss involving overheating of fuses supplying the ER hot water electric heaters. The investigation confirmed that when both heaters operate simultaneously, the combined load is close to the rated capacity of the installed 63A fuses, leading to overheating and increased fire risk. As an immediate risk-control measure, operation has been limited to one heater only. Electrical schematics and load measurements were reviewed together with a shore electrician, confirming that the existing cable and fuse rating are marginal for simultaneous operation. Permanent corrective action will be evaluated, including upgrading the supply cables and protective devices to an appropriate rating in accordance with load requirements. The near-miss has been addressed, risk mitigated, and the case is considered closed, subject to implementation of the permanent corrective action."
   },
   {
-    "id": "e7cb83ae-3a94-4952-be4e-b5ab6ccd20d5",
+    "id": "5ed47386-6c7b-4e62-9012-a08632f50140",
     "vessel": "Selvik Ice",
     "type": "NC",
     "title": "Free-Fall Lifeboat Davit Rollers",
